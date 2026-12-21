@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66b455a5c9aac48be84b1fd975c34248, type: 3}
+  m_Name: Recipe_LabDetector
+  m_EditorClassIdentifier: Assembly-CSharp::Recipe
+  id: lab_detector
+  displayName: "DSU-1 Dedekt\xF6r Mod\xFCl\xFC"
+  nameKey: 
+  description: "\xC7evresindeki 250 metreyi tarar: hangi madenden ka\xE7 tane var,
+    en yak\u0131n\u0131 nerede. E ile tara ve istedi\u011Fin t\xFCr\xFC ekranda i\u015Faretle."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 15
+  ingredients:
+  - item: {fileID: 11400000, guid: 855e5632a22f64d60bfdd58dc1ae7053, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 5c5d786c4ec4649159324fd78aa1a97b, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 0f1d1364a8b7f4c209af64d3bf71bc50, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: cce3ca46a2d2748a2a978aa704335a0e, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: 42e6beac6101b4fd8afa267eb1145cb2, type: 2}
+    amount: 1
+  station: {fileID: 11400000, guid: a0efefbb225194644a77f270fad569f5, type: 2}
+  startsUnlocked: 1
+  hideNameWhenLocked: 0
+  requirements: []
+  lockedHint: 
+  category: 2
+  outputItem: {fileID: 11400000, guid: ffb89377a22614cf4ba3f34fdb80d4a8, type: 2}
+  outputAmount: 1

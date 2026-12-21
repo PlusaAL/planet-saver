@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f200ea7455734c15a6ecdb52ce3a249, type: 3}
+  m_Name: Tech_SeedSpreader
+  m_EditorClassIdentifier: Assembly-CSharp::TerraformingTech
+  id: seed_spreader
+  displayName: Tohum Ekici
+  nameKey: 
+  description: "\xC7im tohumlar\u0131n\u0131 r\xFCzg\xE2rla geni\u015F bir alana
+    da\u011F\u0131t\u0131r; \xE7evresinde en geni\u015F \xE7im \xF6rt\xFCs\xFCn\xFC
+    olu\u015Fturur."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: 03239e6c2542f4460a23c005de1439d4, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: a3ff31e8222444d70b73d795013d172d, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 855e5632a22f64d60bfdd58dc1ae7053, type: 2}
+    amount: 6
+  station: {fileID: 11400000, guid: d6d9b2c2529d248e791b2a49e01ae4b0, type: 2}
+  startsUnlocked: 0
+  hideNameWhenLocked: 0
+  requirements:
+  - kind: 1
+    techLevel: 1
+    entry: {fileID: 11400000, guid: d6bb5cf959d264255b8a7c7fa3b02835, type: 2}
+    stat: 0
+    minValue: 0
+  - kind: 1
+    techLevel: 1
+    entry: {fileID: 11400000, guid: e2e59b1ea01e247df8e6f7d725ba2b4a, type: 2}
+    stat: 0
+    minValue: 0
+  lockedHint: 
+  category: 5
+  planetEffect: "Bitki \xF6rt\xFCs\xFCn\xFCn yay\u0131lmas\u0131n\u0131 ba\u015Flat\u0131r."
+  planetEffectKey: 
+  effectStat: 5
+  effectPerSecond: 0.2
+  startsResearched: 0
+  machineItem: {fileID: 11400000, guid: a986d52ee87034034bc0dc7d1a57e850, type: 2}

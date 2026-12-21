@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4a2a0a05539e44d7b5f92c9f439ce62, type: 3}
+  m_Name: Research_Exoskeleton
+  m_EditorClassIdentifier: Assembly-CSharp::ResearchNode
+  id: exoskeleton
+  displayName: "D\u0131\u015F \u0130skelet Servolar\u0131"
+  description: "Bacaklara servo destek: ko\u015Fmak ve z\u0131plamak %30 daha az
+    enerji harcar."
+  nameKey: 
+  descriptionKey: 
+  icon: {fileID: 21300000, guid: 48d664f394a214eb383e55120d9e1872, type: 3}
+  branch: 2
+  tier: 4
+  prerequisites:
+  - {fileID: 11400000, guid: d82eccbf45af64d8ab6595945d9a5ce9, type: 2}
+  cost:
+  - item: {fileID: 11400000, guid: 6cda4605bf1554f5b819ad97d172b4d6, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: 4057e2c1c32e4475d82f987cc63a8e19, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 13486aae4d1524f4b96f988e69570b33, type: 2}
+    amount: 1
+  seconds: 360
+  needsUplink: 0
+  startsResearched: 0
+  unlocks: []
+  effect: 7
+  effectValue: 0.3

@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f200ea7455734c15a6ecdb52ce3a249, type: 3}
+  m_Name: Tech_MicrobeUnit
+  m_EditorClassIdentifier: Assembly-CSharp::TerraformingTech
+  id: microbe_unit
+  displayName: "Mikrop Yeti\u015Ftirme \xDCnitesi"
+  nameKey: 
+  description: "Dayan\u0131kl\u0131 mikroorganizmalar\u0131 topra\u011Fa yayar. Yan
+    \xFCr\xFCn olarak birka\xE7 dakikada bir besin paketi \xFCretir (E ile al)."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 0
+  ingredients:
+  - item: {fileID: 11400000, guid: 59359c973ccb74b5ba967f1c0e776b18, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: b0b1ad747a3034bca877dfd163058441, type: 2}
+    amount: 9
+  - item: {fileID: 11400000, guid: d13c8998337f14d80aa8543bedee5288, type: 2}
+    amount: 1
+  station: {fileID: 11400000, guid: d6d9b2c2529d248e791b2a49e01ae4b0, type: 2}
+  startsUnlocked: 0
+  hideNameWhenLocked: 0
+  requirements:
+  - kind: 1
+    techLevel: 1
+    entry: {fileID: 11400000, guid: d6d9b2c2529d248e791b2a49e01ae4b0, type: 2}
+    stat: 0
+    minValue: 0
+  lockedHint: "Bu teknolojiyi a\xE7mak i\xE7in gezegenin oksijen seviyesini belirli
+    bir de\u011Fere y\xFCkselt."
+  category: 3
+  planetEffect: "Biyok\xFCtleyi art\u0131r\u0131r ve bitkiler i\xE7in topra\u011F\u0131
+    haz\u0131rlar."
+  planetEffectKey: 
+  effectStat: 3
+  effectPerSecond: 0.1
+  startsResearched: 0
+  machineItem: {fileID: 11400000, guid: 45374941077f44d80abf59e6c2f1e721, type: 2}

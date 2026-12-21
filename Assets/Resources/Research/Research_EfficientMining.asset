@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4a2a0a05539e44d7b5f92c9f439ce62, type: 3}
+  m_Name: Research_EfficientMining
+  m_EditorClassIdentifier: Assembly-CSharp::ResearchNode
+  id: efficient_mining
+  displayName: "Verimli Kaz\u0131"
+  description: "Damarlar\u0131 okumay\u0131 \xF6\u011Frenirsin: her maden toplay\u0131\u015F\u0131nda
+    +1 adet fazla \xE7\u0131kar."
+  nameKey: 
+  descriptionKey: 
+  icon: {fileID: 21300000, guid: e4447a578b9ed4289b367db233b5bdf4, type: 3}
+  branch: 3
+  tier: 1
+  prerequisites:
+  - {fileID: 11400000, guid: 3b655d78d0f9d47378a88d2dd5e46ed7, type: 2}
+  cost:
+  - item: {fileID: 11400000, guid: d22263778898f4f5496d6981c13692fa, type: 2}
+    amount: 4
+  - item: {fileID: 11400000, guid: 4057e2c1c32e4475d82f987cc63a8e19, type: 2}
+    amount: 1
+  seconds: 90
+  needsUplink: 0
+  startsResearched: 0
+  unlocks: []
+  effect: 1
+  effectValue: 1

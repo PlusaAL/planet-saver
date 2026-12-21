@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4a2a0a05539e44d7b5f92c9f439ce62, type: 3}
+  m_Name: Research_Electronics
+  m_EditorClassIdentifier: Assembly-CSharp::ResearchNode
+  id: electronics
+  displayName: Elektronik
+  description: "Silikon ve bak\u0131rla devre kart\u0131 \xFCretimi; hassas i\u015Fler
+    i\xE7in Geli\u015Fmi\u015F \xDCretim Masas\u0131."
+  nameKey: 
+  descriptionKey: 
+  icon: {fileID: 0}
+  branch: 1
+  tier: 1
+  prerequisites:
+  - {fileID: 11400000, guid: 3b655d78d0f9d47378a88d2dd5e46ed7, type: 2}
+  cost:
+  - item: {fileID: 11400000, guid: 4057e2c1c32e4475d82f987cc63a8e19, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: 5c5d786c4ec4649159324fd78aa1a97b, type: 2}
+    amount: 2
+  seconds: 120
+  needsUplink: 0
+  startsResearched: 0
+  unlocks:
+  - {fileID: 11400000, guid: a0efefbb225194644a77f270fad569f5, type: 2}
+  - {fileID: 11400000, guid: 04c9e3cb2d18942dd836e9096479c41a, type: 2}
+  effect: 0
+  effectValue: 0

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f200ea7455734c15a6ecdb52ce3a249, type: 3}
+  m_Name: Tech_TreeSapling
+  m_EditorClassIdentifier: Assembly-CSharp::TerraformingTech
+  id: tree_sapling
+  displayName: "A\u011Fa\xE7 Fidan\u0131"
+  nameKey: 
+  description: "Mars topra\u011F\u0131na uyarlanm\u0131\u015F gen\xE7 a\u011Fa\xE7.
+    Sa\u011F t\u0131k > Yerle\u015Ftir ile dikilir; gezegen yeterince s\u0131cak
+    ve sulu olunca (\u0131s\u0131 10, su 10) b\xFCy\xFCr."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 3
+  ingredients:
+  - item: {fileID: 11400000, guid: 03239e6c2542f4460a23c005de1439d4, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: a3ff31e8222444d70b73d795013d172d, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: d13c8998337f14d80aa8543bedee5288, type: 2}
+    amount: 1
+  station: {fileID: 11400000, guid: d6d9b2c2529d248e791b2a49e01ae4b0, type: 2}
+  startsUnlocked: 1
+  hideNameWhenLocked: 0
+  requirements: []
+  lockedHint: 
+  category: 5
+  planetEffect: "Olgunla\u015F\u0131nca saniyede bitki \xF6rt\xFCs\xFC ve oksijen
+    \xFCretir, \xE7evresine \xE7im yayar."
+  planetEffectKey: 
+  effectStat: 5
+  effectPerSecond: 0.15
+  startsResearched: 1
+  machineItem: {fileID: 11400000, guid: 436f78c1d59fe48ee95d695a23d216aa, type: 2}

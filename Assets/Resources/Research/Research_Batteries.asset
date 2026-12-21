@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4a2a0a05539e44d7b5f92c9f439ce62, type: 3}
+  m_Name: Research_Batteries
+  m_EditorClassIdentifier: Assembly-CSharp::ResearchNode
+  id: batteries
+  displayName: Enerji Depolama
+  description: "Lityum-nikel h\xFCcreler ve ileri par\xE7alar i\xE7in Teknoloji Laboratuvar\u0131."
+  nameKey: 
+  descriptionKey: 
+  icon: {fileID: 0}
+  branch: 1
+  tier: 3
+  prerequisites:
+  - {fileID: 11400000, guid: f1efd036eaf924ce2abe5b7b5d7354b3, type: 2}
+  cost:
+  - item: {fileID: 11400000, guid: 132f619e2b8024e01ae1e8070f2d2567, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 0f1d1364a8b7f4c209af64d3bf71bc50, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: 4057e2c1c32e4475d82f987cc63a8e19, type: 2}
+    amount: 2
+  seconds: 300
+  needsUplink: 0
+  startsResearched: 0
+  unlocks:
+  - {fileID: 11400000, guid: 8acb6e9def47d4ebab1fcd8e8f495f5d, type: 2}
+  - {fileID: 11400000, guid: c6352a2f1c1e34188928ea131728095f, type: 2}
+  effect: 0
+  effectValue: 0

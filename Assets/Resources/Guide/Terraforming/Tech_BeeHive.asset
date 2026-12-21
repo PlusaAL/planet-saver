@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f200ea7455734c15a6ecdb52ce3a249, type: 3}
+  m_Name: Tech_BeeHive
+  m_EditorClassIdentifier: Assembly-CSharp::TerraformingTech
+  id: bee_hive
+  displayName: "Ar\u0131 Kovan\u0131"
+  nameKey: 
+  description: "Mars'a uyarlanm\u0131\u015F ar\u0131 kolonisi. \xC7i\xE7ek ister
+    (bitki 40); \xE7al\u0131\u015F\u0131rken bal \xFCretir (E ile al) ve tozla\u015Fmayla
+    t\xFCm bitki makinelerini %15 g\xFC\xE7lendirir."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 5
+  ingredients:
+  - item: {fileID: 11400000, guid: d8fbedc7f9c464e7faffd101902dad43, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: d22263778898f4f5496d6981c13692fa, type: 2}
+    amount: 9
+  - item: {fileID: 11400000, guid: a5b7e73291d48498aab4f32badeaf580, type: 2}
+    amount: 1
+  station: {fileID: 11400000, guid: d6d9b2c2529d248e791b2a49e01ae4b0, type: 2}
+  startsUnlocked: 1
+  hideNameWhenLocked: 0
+  requirements: []
+  lockedHint: 
+  category: 5
+  planetEffect: "Tozla\u015Fmayla bitki \xF6rt\xFCs\xFCn\xFCn b\xFCy\xFCmesini h\u0131zland\u0131r\u0131r,
+    biyok\xFCtle ekler."
+  planetEffectKey: 
+  effectStat: 5
+  effectPerSecond: 0.2
+  startsResearched: 1
+  machineItem: {fileID: 11400000, guid: 58955e91389a249a9bad2987cb492a78, type: 2}

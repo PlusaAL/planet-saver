@@ -1,0 +1,2199 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_tr
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: 1bb439f3587514b36879c48d0ef2b707, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3891257344
+    m_Localized: Yeni Oyun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3899645952
+    m_Localized: Oyuna Devam Et
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840256
+    m_Localized: Ayarlar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840257
+    m_Localized: "Oyundan \xC7\u0131k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840258
+    m_Localized: "Hen\xFCz kay\u0131tl\u0131 oyun bulunmuyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840259
+    m_Localized: Ayarlar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840260
+    m_Localized: "De\u011Fi\u015Fiklikler an\u0131nda uygulan\u0131r ve kaydedilir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840261
+    m_Localized: Ses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840262
+    m_Localized: "G\xF6r\xFCnt\xFC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840263
+    m_Localized: Grafik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840264
+    m_Localized: Dil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840265
+    m_Localized: Ana Ses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840266
+    m_Localized: "M\xFCzik"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840267
+    m_Localized: Ses Efektleri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840268
+    m_Localized: "\xC7\xF6z\xFCn\xFCrl\xFCk"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840269
+    m_Localized: Ekran Modu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840270
+    m_Localized: Tam Ekran
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840271
+    m_Localized: Pencereli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840272
+    m_Localized: Dikey Senkronizasyon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840273
+    m_Localized: "FPS S\u0131n\u0131r\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840274
+    m_Localized: "Grafik \xD6n Ayar\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840275
+    m_Localized: Doku Kalitesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840276
+    m_Localized: "G\xF6r\xFC\u015F Mesafesi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840277
+    m_Localized: "G\xF6lge Kalitesi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840278
+    m_Localized: "Kenar Yumu\u015Fatma"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840279
+    m_Localized: "\xC7\xF6z\xFCn\xFCrl\xFCk \xD6l\xE7e\u011Fi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840280
+    m_Localized: "G\xF6rsel Efektler"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840281
+    m_Localized: "D\xFC\u015F\xFCk"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840282
+    m_Localized: Orta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840283
+    m_Localized: "Y\xFCksek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840284
+    m_Localized: Ultra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840285
+    m_Localized: "\xD6zel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840286
+    m_Localized: "Yak\u0131n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840287
+    m_Localized: Orta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840288
+    m_Localized: Uzak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840289
+    m_Localized: "\xC7ok Uzak"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840290
+    m_Localized: "A\xE7\u0131k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840291
+    m_Localized: "Kapal\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840292
+    m_Localized: "S\u0131n\u0131rs\u0131z"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840293
+    m_Localized: Geri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840294
+    m_Localized: Oyun Dili
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840295
+    m_Localized: "Oyundan \xC7\u0131k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840296
+    m_Localized: "Oyundan \xE7\u0131kmak istedi\u011Fine emin misin?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840297
+    m_Localized: "Evet, \xC7\u0131k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840298
+    m_Localized: "Hay\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840299
+    m_Localized: "Y\xFCkleniyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065216860160
+    m_Localized: K
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065225248768
+    m_Localized: D
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065225248769
+    m_Localized: G
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065225248770
+    m_Localized: B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361362755584
+    m_Localized: Envanter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361366949888
+    m_Localized: Karakter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361366949889
+    m_Localized: "D\xF6nd\xFCrmek i\xE7in s\xFCr\xFCkle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361366949890
+    m_Localized: Kapat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649790468096
+    m_Localized: "Ad\u0131n\u0131 Se\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662400
+    m_Localized: "Sohbette bu adla g\xF6r\xFCneceksin."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662401
+    m_Localized: "Ad\u0131n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662402
+    m_Localized: "2-16 karakter: harf, rakam, bo\u015Fluk, _ veya -"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662403
+    m_Localized: "Ba\u015Fla"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662404
+    m_Localized: 'Mesaj yaz (komutlar: /help)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662405
+    m_Localized: "{0} oyuna kat\u0131ld\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662406
+    m_Localized: "Bilinmeyen komut: {0}. Komutlar i\xE7in /help yaz."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662407
+    m_Localized: Bu komutu kullanma yetkin yok.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662408
+    m_Localized: "Kullan\u0131labilir komutlar:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662409
+    m_Localized: "U\xE7ma modu a\xE7\u0131k. Q: y\xFCksel, E: al\xE7al, Shift: h\u0131zl\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662410
+    m_Localized: "U\xE7ma modu kapal\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662411
+    m_Localized: "Bu listeyi g\xF6sterir"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662412
+    m_Localized: "U\xE7ma modunu a\xE7ar/kapat\u0131r (Q y\xFCksel, E al\xE7al, Shift
+      h\u0131zl\u0131)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662413
+    m_Localized: "Haritadaki maden ve sand\u0131k listesini a\xE7ar/kapat\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662414
+    m_Localized: Haritadaki Nesneler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662415
+    m_Localized: "T\u0131kla: konumlar\u0131 g\xF6ster / gizle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662416
+    m_Localized: Madenler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662417
+    m_Localized: "Sand\u0131klar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662418
+    m_Localized: Demir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662419
+    m_Localized: Buz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662420
+    m_Localized: "Bak\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662421
+    m_Localized: Silikon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662422
+    m_Localized: "Sand\u0131k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415486267392
+    m_Localized: Topla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461696
+    m_Localized: "A\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461697
+    m_Localized: Al
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461698
+    m_Localized: Envanter dolu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461699
+    m_Localized: "Atmak i\xE7in pencerenin d\u0131\u015F\u0131na s\xFCr\xFCkle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461700
+    m_Localized: SANDIK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461701
+    m_Localized: Hepsini Al
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461702
+    m_Localized: "A\xE7l\u0131k, susuzluk, dayan\u0131kl\u0131l\u0131k ve oksijeni
+      doldurur"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461703
+    m_Localized: "Madenleri silip yeni yerlere da\u011F\u0131t\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461704
+    m_Localized: "Sand\u0131klar\u0131 silip yeni yerlere da\u011F\u0131t\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461705
+    m_Localized: "B\xFCt\xFCn sand\u0131klar\u0131n i\xE7ini yeniden doldurur"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461706
+    m_Localized: "T\xFCm de\u011Ferler dolduruldu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461707
+    m_Localized: "Madenler yeni konumlara yerle\u015Ftirildi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461708
+    m_Localized: "Sand\u0131klar yeni konumlara yerle\u015Ftirildi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461709
+    m_Localized: "{0} sand\u0131\u011F\u0131n i\xE7i yenilendi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 678941646905344
+    m_Localized: "MEK\u0130K DEPOSU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 678941646905345
+    m_Localized: Mekik Deposu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084430692352
+    m_Localized: "K\xF6m\xFCr"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886656
+    m_Localized: Lityum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886657
+    m_Localized: "Oksijen T\xFCp\xFC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886658
+    m_Localized: Yemek Paketi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886659
+    m_Localized: Su Kesesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886660
+    m_Localized: "Devre Kart\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382784
+    m_Localized: bozuk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382785
+    m_Localized: Maden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382786
+    m_Localized: Yiyecek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382787
+    m_Localized: "\u0130\xE7ecek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382788
+    m_Localized: Ekipman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382789
+    m_Localized: "Par\xE7a"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382790
+    m_Localized: "Son kullanma: {0} kald\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577088
+    m_Localized: "Bozuldu! Bu e\u015Fya art\u0131k kullan\u0131lamaz."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577089
+    m_Localized: "Sa\u011F t\u0131k: Kullan veya At"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577090
+    m_Localized: "Sa\u011F t\u0131k: At"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577091
+    m_Localized: Kullan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577092
+    m_Localized: At
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577093
+    m_Localized: "\u015Eu an kullan\u0131lamaz"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577094
+    m_Localized: "{0} kullan\u0131ld\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577095
+    m_Localized: "Bu e\u015Fya bozulmu\u015F, kullan\u0131lamaz"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577096
+    m_Localized: "Mars'\u0131n k\u0131rm\u0131z\u0131 rengini veren demir cevheri.
+      Panel, g\xF6vde ve yap\u0131 malzemesi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577097
+    m_Localized: "Donmu\u015F su. Eritilince i\xE7me suyu, ayr\u0131\u015Ft\u0131r\u0131l\u0131nca
+      oksijen verir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577098
+    m_Localized: "\u0130letken bir metal. Kablo, devre ve motor yap\u0131m\u0131nda
+      kullan\u0131l\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577099
+    m_Localized: "Kum ve kayalardan elde edilen yar\u0131 iletken. \xC7ip ve g\xFCne\u015F
+      paneli yap\u0131m\u0131n\u0131n temeli."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577100
+    m_Localized: "Yan\u0131c\u0131 karbon kayas\u0131. Yak\u0131t ve \u0131s\u0131
+      kayna\u011F\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577101
+    m_Localized: "Hafif bir metal. \u015Earj edilebilir pillerin ana malzemesi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577102
+    m_Localized: "S\u0131k\u0131\u015Ft\u0131r\u0131lm\u0131\u015F oksijen. Kullan\u0131nca
+      oksijenini tamamen doldurur."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577103
+    m_Localized: "Vakumlu yemek paketi. Kullan\u0131nca a\xE7l\u0131\u011F\u0131n\u0131
+      tamamen giderir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577104
+    m_Localized: "\u0130\xE7me suyu kesesi. Kullan\u0131nca susuzlu\u011Funu tamamen
+      giderir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577105
+    m_Localized: "Elektronik devre kart\u0131. Cihaz onar\u0131m\u0131 ve \xFCretiminde
+      kullan\u0131l\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902562754560
+    m_Localized: "TEKNOLOJ\u0130 REHBER\u0130"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948864
+    m_Localized: "\xDCRET\u0130M"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948865
+    m_Localized: "\xDCRET\u0130M MASALARI"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948866
+    m_Localized: "D\xDCNYALA\u015ETIRMA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948867
+    m_Localized: Kapat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948868
+    m_Localized: 'Teknoloji Seviyesi: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948869
+    m_Localized: "Temel \xDCretim"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948870
+    m_Localized: "Ara\xE7lar ve Ekipmanlar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948871
+    m_Localized: "\xDCretim \u0130stasyonlar\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948872
+    m_Localized: "Yap\u0131lar ve \xDCs Par\xE7alar\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948873
+    m_Localized: Enerji Sistemleri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948874
+    m_Localized: "Geli\u015Fmi\u015F Teknolojiler"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948875
+    m_Localized: "Temel \xDCretim Masas\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948876
+    m_Localized: "Geli\u015Fmi\u015F \xDCretim Masas\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948877
+    m_Localized: "Biyoloji Laboratuvar\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948878
+    m_Localized: "Teknoloji Laboratuvar\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948879
+    m_Localized: "\xD6zel \xDCretim \u0130stasyonlar\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948880
+    m_Localized: "Oksijen \xDCretimi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948881
+    m_Localized: "S\u0131cakl\u0131k Art\u0131\u015F\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948882
+    m_Localized: "Atmosferik Bas\u0131n\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948883
+    m_Localized: "Biyolojik Geli\u015Fim"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948884
+    m_Localized: "Su Olu\u015Fumu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948885
+    m_Localized: "Bitki \xD6rt\xFCs\xFC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948886
+    m_Localized: "\u0130leri D\xFCnyala\u015Ft\u0131rma"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948887
+    m_Localized: "Bu kategoride hen\xFCz kay\u0131t yok."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948888
+    m_Localized: "Gezegen \xFCzerindeki etkisi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948889
+    m_Localized: '{0}: +{1} / sn'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948890
+    m_Localized: "\u015Fu an: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948891
+    m_Localized: "hen\xFCz \xF6l\xE7\xFClm\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948892
+    m_Localized: Gerekli malzemeler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948893
+    m_Localized: "\u0130n\u015Fa malzemeleri"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948894
+    m_Localized: Malzeme gerekmiyor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948895
+    m_Localized: 'Sende: {0}/{1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948896
+    m_Localized: "T\xFCm malzemeler envanterinde var."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948897
+    m_Localized: "Baz\u0131 malzemeler eksik."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948898
+    m_Localized: "\xDCretilen"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948899
+    m_Localized: "\xDCretim istasyonu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948900
+    m_Localized: "\u0130stasyon gerekmez, elde \xFCretilir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948901
+    m_Localized: "\u0130stasyon"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948902
+    m_Localized: "Elde \xFCretilir"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948903
+    m_Localized: "Burada \xFCretilenler"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948904
+    m_Localized: "Hen\xFCz bu istasyona ba\u011Fl\u0131 tarif yok."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948905
+    m_Localized: "Kilit a\xE7\u0131lma \u015Fart\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948906
+    m_Localized: "Ba\u015Flang\u0131\xE7ta a\xE7\u0131k."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948907
+    m_Localized: "Oyunda ilerledik\xE7e a\xE7\u0131lacak."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948908
+    m_Localized: "Teknoloji seviyesi {0} olmal\u0131 (\u015Fu an {1})"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948909
+    m_Localized: "\xD6nce a\xE7\u0131lmal\u0131: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948910
+    m_Localized: "Gezegenin {0} de\u011Ferini en az {1} yap"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948911
+    m_Localized: ???
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948912
+    m_Localized: Kilitli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948913
+    m_Localized: "A\xE7\u0131k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948914
+    m_Localized: "Ara\u015Ft\u0131r\u0131labilir"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948915
+    m_Localized: "\xDCretilebilir"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948916
+    m_Localized: Aktif
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948917
+    m_Localized: oksijen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948918
+    m_Localized: "s\u0131cakl\u0131k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948919
+    m_Localized: "bas\u0131n\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948920
+    m_Localized: "biyok\xFCtle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948921
+    m_Localized: su
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948922
+    m_Localized: bitki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948923
+    m_Localized: "d\xFCnyala\u015Ft\u0131rma endeksi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948924
+    m_Localized: 'Teknoloji seviyesini ayarlar: /techlevel 3'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948925
+    m_Localized: "Rehberdeki her \u015Feyi a\xE7ar ve t\xFCm ara\u015Ft\u0131rmalar\u0131
+      bitirir"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948926
+    m_Localized: 'Teknoloji seviyesi: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948927
+    m_Localized: "Rehberdeki t\xFCm tarif ve teknolojilerin kilidi a\xE7\u0131ld\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050240
+    m_Localized: "Al\xFCminyum"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050241
+    m_Localized: "S\xFClf\xFCr"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050242
+    m_Localized: Nikel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050243
+    m_Localized: Titanyum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050244
+    m_Localized: "Hafif ve paslanmayan metal. T\xFCp, g\xF6vde ve \xE7er\xE7eve yap\u0131m\u0131nda
+      kullan\u0131l\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050245
+    m_Localized: "Volkanik b\xF6lgelerde bulunan sar\u0131 mineral. Kimyasallar ve
+      sera gazlar\u0131 i\xE7in hammadde."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050246
+    m_Localized: "Dayan\u0131kl\u0131 bir metal. Pil elektrotlar\u0131nda ve paslanmaz
+      ala\u015F\u0131mlarda kullan\u0131l\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244544
+    m_Localized: "\xC7ok sa\u011Flam ve hafif bir metal. Geli\u015Fmi\u015F alet
+      ve makine par\xE7alar\u0131 i\xE7in."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244545
+    m_Localized: "\xC7im Tohumu Paketi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244546
+    m_Localized: "\xC7i\xE7ek Tohumu Paketi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244547
+    m_Localized: "Dayan\u0131kl\u0131 \xE7im tohumlar\u0131. D\xFCnyala\u015Ft\u0131rmada
+      ilk bitki \xF6rt\xFCs\xFC i\xE7in kullan\u0131lacak."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244548
+    m_Localized: "Renkli \xE7i\xE7ek tohumlar\u0131. Bitki \xF6rt\xFCs\xFC geli\u015Ftik\xE7e
+      ekilebilecek."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244549
+    m_Localized: Tohum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2863106194661376
+    m_Localized: "I\u015F\u0131nlan"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2863106203049984
+    m_Localized: "Meki\u011Fin \u0130\xE7i"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2863106203049985
+    m_Localized: "D\u0131\u015Far\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225728
+    m_Localized: "Depolama Dolab\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225729
+    m_Localized: "Depolama Dolab\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225730
+    m_Localized: "9 b\xF6lmeli dolap. Sa\u011F t\u0131k > Yerle\u015Ftir ile \xF6n\xFCne
+      kurulur, E ile a\xE7\u0131l\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225731
+    m_Localized: "E\u015Fya / Mobilya"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225732
+    m_Localized: "Yerle\u015Ftir"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225733
+    m_Localized: "{0} yerle\u015Ftirildi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225734
+    m_Localized: Burada yer yok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320934350848
+    m_Localized: El Feneri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545152
+    m_Localized: "LED fener. Sa\u011F t\u0131k > Kullan ile a\xE7\u0131l\u0131r ve
+      kapan\u0131r; bakt\u0131\u011F\u0131n y\xF6n\xFC ayd\u0131nlat\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545153
+    m_Localized: "Geli\u015Fmi\u015F Matkap"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545154
+    m_Localized: "Titanyum u\xE7lu matkap. Envanterindeyken her maden toplay\u0131\u015F\u0131nda
+      +1 adet fazla \xE7\u0131kar\u0131rs\u0131n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545155
+    m_Localized: Zemin Paneli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545156
+    m_Localized: "Demir zemin plakas\u0131. Sa\u011F t\u0131k > Yerle\u015Ftir: \xF6n\xFCndeki
+      kareye d\xFCz oturur, yan yana koyunca d\xFCz bir platform olur."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545157
+    m_Localized: Duvar Paneli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545158
+    m_Localized: "Al\xFCminyum \xE7er\xE7eveli demir duvar. Sa\u011F t\u0131k > Yerle\u015Ftir:
+      bulundu\u011Fun karenin bakt\u0131\u011F\u0131n kenar\u0131na dikilir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545159
+    m_Localized: "K\xF6m\xFCr Jenerat\xF6r\xFC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545160
+    m_Localized: "Yerle\u015Ftirilebilir k\xF6m\xFCr jenerat\xF6r\xFC. E ile a\xE7\u0131p
+      i\xE7ine k\xF6m\xFCr koy: her k\xF6m\xFCr 4 dakika yanar ve 16 m i\xE7indeki
+      makineler %30 daha h\u0131zl\u0131 \xE7al\u0131\u015F\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545161
+    m_Localized: "G\xFCne\u015F Paneli"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545162
+    m_Localized: "Yerle\u015Ftirilebilir g\xFCne\u015F paneli. G\xFCnd\xFCz enerji
+      \xFCretir: 14 m i\xE7indeki makineler %20 daha h\u0131zl\u0131 \xE7al\u0131\u015F\u0131r.
+      Y\xF6r\xFCnge Aynas\u0131 tarifinde de kullan\u0131l\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545163
+    m_Localized: Lityum Batarya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545164
+    m_Localized: "Lityum-nikel enerji deposu. D\u0131\u015F iskelet, geli\u015Fmi\u015F
+      giysi ve y\xF6r\xFCnge aynas\u0131 i\xE7in gerekir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545165
+    m_Localized: Alet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545166
+    m_Localized: "Par\xE7a"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545167
+    m_Localized: "\xDCret"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545168
+    m_Localized: "\u0130n\u015Fa Et"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545169
+    m_Localized: "\u0130n\u015Fa edildi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545170
+    m_Localized: "{0} \xFCretildi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545171
+    m_Localized: "{0} in\u015Fa edildi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545172
+    m_Localized: "Bu tarif hen\xFCz kilitli"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545173
+    m_Localized: "\xD6nce istasyonu in\u015Fa et: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545174
+    m_Localized: Malzemeler eksik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545175
+    m_Localized: Envanterde yer yok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545176
+    m_Localized: "Bu tarif bir e\u015Fya \xFCretmiyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739456
+    m_Localized: "Duraklat\u0131ld\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739457
+    m_Localized: "Oyuna D\xF6n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739458
+    m_Localized: Oyunu Kaydet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739459
+    m_Localized: "Kay\u0131t Y\xFCkle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739460
+    m_Localized: "Ana Men\xFC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739461
+    m_Localized: "Oyundan \xC7\u0131k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739462
+    m_Localized: "Kaydedilmemi\u015F ilerleme kaybolur. Emin misin?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739463
+    m_Localized: Evet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739464
+    m_Localized: "Hay\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739465
+    m_Localized: "Vazge\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739466
+    m_Localized: Sil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739467
+    m_Localized: Oyunu Kaydet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739468
+    m_Localized: "Kay\u0131ttan Devam Et"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739469
+    m_Localized: Slot {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739470
+    m_Localized: "Bo\u015F slot"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739471
+    m_Localized: "Kaydetmek i\xE7in t\u0131kla"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739472
+    m_Localized: "{0}  \u2022  Oyun s\xFCresi {1}  \u2022  {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739473
+    m_Localized: "Meki\u011Fin i\xE7i"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739474
+    m_Localized: "Mars y\xFCzeyi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739475
+    m_Localized: "Kayda \u0130sim Ver"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739476
+    m_Localized: "Kay\u0131t ad\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739477
+    m_Localized: "Bu slottaki \"{0}\" kayd\u0131n\u0131n \xFCzerine yaz\u0131lacak."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739478
+    m_Localized: Kaydet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739479
+    m_Localized: 'Oyun kaydedildi: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739480
+    m_Localized: "Kay\u0131t ba\u015Far\u0131s\u0131z oldu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739481
+    m_Localized: "Hen\xFCz kay\u0131tl\u0131 oyun yok"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739482
+    m_Localized: "\"{0}\" kayd\u0131 silinsin mi?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739483
+    m_Localized: "Kay\u0131t {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739484
+    m_Localized: '{0} sa {1} dk'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739485
+    m_Localized: '{0} dk'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739486
+    m_Localized: "{0} in\u015Fa edilmi\u015F olmal\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739487
+    m_Localized: "Kay\u0131t y\xFCklendi: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825124773888
+    m_Localized: Makine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968192
+    m_Localized: "\u0130ncele"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968193
+    m_Localized: Kullan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968194
+    m_Localized: "Oksijen Jenerat\xF6r\xFC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968195
+    m_Localized: "Atmosfere oksijen salar ve \xE7evresinde solunabilir bir alan olu\u015Fturur.
+      Sa\u011F t\u0131k > Yerle\u015Ftir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968196
+    m_Localized: "Is\u0131t\u0131c\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968197
+    m_Localized: "Gezegenin y\xFCzey s\u0131cakl\u0131\u011F\u0131n\u0131 yava\u015F\xE7a
+      y\xFCkseltir. Sa\u011F t\u0131k > Yerle\u015Ftir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968198
+    m_Localized: "Gaz Sal\u0131c\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968199
+    m_Localized: "Sera gaz\u0131 salarak atmosfer bas\u0131nc\u0131n\u0131 art\u0131r\u0131r.
+      Sa\u011F t\u0131k > Yerle\u015Ftir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968200
+    m_Localized: "Mikrop Yeti\u015Ftirme \xDCnitesi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968201
+    m_Localized: "Biyok\xFCtleyi art\u0131r\u0131r ve birka\xE7 dakikada bir besin
+      paketi \xFCretir (E ile al). Sa\u011F t\u0131k > Yerle\u015Ftir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968202
+    m_Localized: Buz Eritici
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968203
+    m_Localized: "Gezegendeki su miktar\u0131n\u0131 art\u0131r\u0131r ve birka\xE7
+      dakikada bir su kesesi doldurur (E ile al). Sa\u011F t\u0131k > Yerle\u015Ftir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968204
+    m_Localized: "Gezegen Sondaj\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968205
+    m_Localized: "Birka\xE7 dakikada bir rastgele bir maden \xE7\u0131kar\u0131p
+      deposuna koyar (E ile a\xE7). Sa\u011F t\u0131k > Yerle\u015Ftir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968206
+    m_Localized: "Hava \u0130stasyonu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968207
+    m_Localized: "Gezegenin de\u011Ferlerini \xF6l\xE7er; E ile \xF6l\xE7\xFCmleri
+      oku. Sa\u011F t\u0131k > Yerle\u015Ftir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968208
+    m_Localized: "Uydu \u0130stasyonu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968209
+    m_Localized: "Uydu ba\u011Flant\u0131s\u0131 kurar: yerle\u015Ftirildi\u011Fi
+      s\xFCrece rehberde d\xFCnyala\u015Ft\u0131rma teknolojileri ara\u015Ft\u0131r\u0131labilir.
+      Sa\u011F t\u0131k > Yerle\u015Ftir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968210
+    m_Localized: Tavan Paneli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968211
+    m_Localized: "\xDCs in\u015Fas\u0131 i\xE7in ayd\u0131nlatma yuval\u0131 tavan
+      plakas\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968212
+    m_Localized: "{0} \xE7al\u0131\u015F\u0131yor: saniyede +{1} {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968213
+    m_Localized: "Uydu ba\u011Flant\u0131s\u0131 aktif: rehberde (B) d\xFCnyala\u015Ft\u0131rma
+      teknolojilerini ara\u015Ft\u0131rabilirsin."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968214
+    m_Localized: "Hava istasyonu \xF6l\xE7\xFCmleri:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968215
+    m_Localized: "Ara\u015Ft\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968216
+    m_Localized: "{0} ara\u015Ft\u0131r\u0131ld\u0131: art\u0131k \xFCretilebilir"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968217
+    m_Localized: "{0} \xFCretildi. Envanterde sa\u011F t\u0131k > Yerle\u015Ftir
+      ile kur."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968218
+    m_Localized: "Ara\u015Ft\u0131rma i\xE7in bir Uydu \u0130stasyonu kur (Yap\u0131lar)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862656
+    m_Localized: Laboratuvar Duvar Paneli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862657
+    m_Localized: "I\u015F\u0131k \u015Feritli, pencereli laboratuvar duvar\u0131.
+      Sa\u011F t\u0131k > Yerle\u015Ftir (kenara dikilir). Her laboratuvar paneli
+      ara\u015Ft\u0131rmay\u0131 %2 h\u0131zland\u0131r\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862658
+    m_Localized: Laboratuvar Zemin Paneli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862659
+    m_Localized: "Beyaz laboratuvar zemini. Sa\u011F t\u0131k > Yerle\u015Ftir (\u0131zgaraya
+      d\xFCz oturur). Her laboratuvar paneli ara\u015Ft\u0131rmay\u0131 %2 h\u0131zland\u0131r\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862660
+    m_Localized: Laboratuvar Tavan Paneli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862661
+    m_Localized: "Lambal\u0131 tavan plakas\u0131: duvarlar\u0131n \xFCst\xFCne oturur,
+      alt\u0131n\u0131 ayd\u0131nlat\u0131r. Ara\u015Ft\u0131rmay\u0131 %2 h\u0131zland\u0131r\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862662
+    m_Localized: "Laboratuvar Tezg\xE2h\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862663
+    m_Localized: "Laboratuvar tezg\xE2h\u0131. Sa\u011F t\u0131k > Yerle\u015Ftir;
+      E ile teknoloji rehberini ve ara\u015Ft\u0131rma a\u011Fac\u0131n\u0131 a\xE7ar.
+      Ara\u015Ft\u0131rmay\u0131 %15 h\u0131zland\u0131r\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862664
+    m_Localized: BioCore Sunucusu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862665
+    m_Localized: "BioCore sunucusu. Sa\u011F t\u0131k > Yerle\u015Ftir. Ara\u015Ft\u0131rmay\u0131
+      %15 + %35 h\u0131zland\u0131r\u0131r (en \xE7ok 2 sunucu); E ile \xE7al\u0131\u015Fan
+      ara\u015Ft\u0131rmay\u0131 izle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862666
+    m_Localized: "DSU-1 Dedekt\xF6r Mod\xFCl\xFC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862667
+    m_Localized: "DSU-1 dedekt\xF6r\xFC. Sa\u011F t\u0131k > Yerle\u015Ftir; E ile
+      250 metreyi tara, madenleri say ve istedi\u011Fin t\xFCr\xFC ekranda i\u015Faretle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862668
+    m_Localized: Sterilizasyon Kabini
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862669
+    m_Localized: "Sterilizasyon kabini (5 b\xF6lme). \u0130\xE7ine konan yiyecek,
+      su ve oksijen t\xFCpleri 30 saniyede tazelenir; bozulmu\u015Flar bile kurtulur."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862670
+    m_Localized: "S\u0131v\u0131 Azot Tank\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862671
+    m_Localized: "S\u0131v\u0131 azot tank\u0131 (9 b\xF6lme). \u0130\xE7ine konan
+      hi\xE7bir \u015Fey bozulmaz."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042112
+    m_Localized: "Ara\u015Ft\u0131rma A\u011Fac\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042113
+    m_Localized: Kapat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042114
+    m_Localized: "Ara\u015Ft\u0131rma h\u0131z\u0131: %{0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042115
+    m_Localized: "Ara\u015Ft\u0131r\u0131l\u0131yor: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042116
+    m_Localized: "\u015Eu an aktif bir ara\u015Ft\u0131rma yok. A\u011Fa\xE7tan bir
+      d\xFC\u011F\xFCm se\xE7."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042117
+    m_Localized: "{0} kald\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042118
+    m_Localized: "Tamamland\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042119
+    m_Localized: "Ara\u015Ft\u0131r\u0131l\u0131yor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042120
+    m_Localized: "Ara\u015Ft\u0131r\u0131labilir"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042121
+    m_Localized: Kilitli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042122
+    m_Localized: "Ara\u015Ft\u0131rmay\u0131 Ba\u015Flat"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042123
+    m_Localized: "Ara\u015Ft\u0131rmay\u0131 \u0130ptal Et"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042124
+    m_Localized: "Ara\u015Ft\u0131rma iptal edildi, malzemeler geri verildi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042125
+    m_Localized: "Tamamland\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042126
+    m_Localized: "Ara\u015Ft\u0131rma ba\u015Flad\u0131: {0}. Oyun oynarken ilerler."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042127
+    m_Localized: "Ara\u015Ft\u0131rma tamamland\u0131: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042128
+    m_Localized: "\xD6nce Ara\u015Ft\u0131r\u0131lmal\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236416
+    m_Localized: "\xD6n ko\u015Ful yok"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236417
+    m_Localized: "Yerle\u015Ftirilmi\u015F bir Uydu \u0130stasyonu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236418
+    m_Localized: Maliyet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236419
+    m_Localized: Malzeme gerekmez
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236420
+    m_Localized: "S\xFCre"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236421
+    m_Localized: "{0}  (senin h\u0131z\u0131nla {1})"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236422
+    m_Localized: "Yerle\u015Ftirilen her laboratuvar e\u015Fyas\u0131 (tezg\xE2h,
+      sunucu, dedekt\xF6r, kabin, tank) ara\u015Ft\u0131rmay\u0131 %15 h\u0131zland\u0131r\u0131r,
+      en \xE7ok 5 e\u015Fya."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236423
+    m_Localized: "A\xE7t\u0131klar\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236424
+    m_Localized: istasyon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236425
+    m_Localized: "d\xFCnyala\u015Ft\u0131rma"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236426
+    m_Localized: tarif
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236427
+    m_Localized: "\xD6nce s\xFCren ara\u015Ft\u0131rma bitmeli (ya da iptal et)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236428
+    m_Localized: "\xD6nce \xF6n ko\u015Fullar\u0131 ara\u015Ft\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236429
+    m_Localized: "\xD6nce bir Uydu \u0130stasyonu yerle\u015Ftir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236430
+    m_Localized: Malzemeler eksik.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236431
+    m_Localized: "\u0130n\u015Fa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236432
+    m_Localized: Elektronik ve Enerji
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236433
+    m_Localized: Madencilik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236434
+    m_Localized: "D\xFCnyala\u015Ft\u0131rma"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236435
+    m_Localized: Biyoloji
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236436
+    m_Localized: "Ara\u015Ft\u0131rma"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236437
+    m_Localized: "Ara\u015Ft\u0131rma: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236438
+    m_Localized: "Ara\u015Ft\u0131rma A\u011Fac\u0131nda A\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236439
+    m_Localized: "Bu girdi ara\u015Ft\u0131rmayla a\xE7\u0131l\u0131r: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268734222336
+    m_Localized: "A\u015Fama {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416640
+    m_Localized: "Geli\u015Ftirme"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416641
+    m_Localized: Etkisi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416642
+    m_Localized: "\u015Eu an toplam: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416643
+    m_Localized: "\u2014"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416644
+    m_Localized: "Her maden toplay\u0131\u015F\u0131nda +{0} adet"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416645
+    m_Localized: "\xDCretim makineleri %{0} daha h\u0131zl\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416646
+    m_Localized: "Ara\u015Ft\u0131rmalar %{0} daha h\u0131zl\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416647
+    m_Localized: "Yeni yiyecek, su ve t\xFCpler %{0} daha ge\xE7 bozulur"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416648
+    m_Localized: "D\xFCnyala\u015Ft\u0131rma makineleri %{0} daha g\xFC\xE7l\xFC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416649
+    m_Localized: "D\u0131\u015Far\u0131da %{0} daha az oksijen harcan\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416650
+    m_Localized: "Ko\u015Fmak ve z\u0131plamak %{0} daha az enerji harcar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416651
+    m_Localized: "A\xE7l\u0131k %{0} daha yava\u015F artar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416652
+    m_Localized: "Susuzluk %{0} daha yava\u015F artar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416653
+    m_Localized: Hayatta Kalma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392000
+    m_Localized: "El feneri a\xE7\u0131ld\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392001
+    m_Localized: "El feneri kapand\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392002
+    m_Localized: "Tohum Saks\u0131s\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392003
+    m_Localized: "Mars topra\u011F\u0131yla dolu ekim kab\u0131. Bitki \xF6rt\xFCs\xFCn\xFC
+      art\u0131r\u0131r, \xE7evresine \xE7im yayar ve birka\xE7 dakikada bir \xE7im
+      tohumu \xFCretir (E ile al)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392004
+    m_Localized: Tohum Ekici
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392005
+    m_Localized: "\xC7im tohumlar\u0131n\u0131 r\xFCzg\xE2rla geni\u015F alana yayar:
+      \xE7evresinde en geni\u015F \xE7im \xF6rt\xFCs\xFCn\xFC o olu\u015Fturur. Sa\u011F
+      t\u0131k > Yerle\u015Ftir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392006
+    m_Localized: "\xC7i\xE7ek Tarlas\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392007
+    m_Localized: "\xC7i\xE7ek tarlas\u0131: bitki \xF6rt\xFCs\xFCn\xFC h\u0131zla
+      art\u0131r\u0131r, \xE7evresine \xE7im ve \xE7i\xE7ek yayar, birka\xE7 dakikada
+      bir \xE7i\xE7ek tohumu \xFCretir (E ile al)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392008
+    m_Localized: "Y\xF6r\xFCnge Aynas\u0131 Vericisi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392009
+    m_Localized: "Y\xF6r\xFCngedeki ayna dizisini y\xF6nlendirir; t\xFCm gezegenin
+      s\u0131cakl\u0131\u011F\u0131n\u0131 h\u0131zla art\u0131r\u0131r. Sa\u011F
+      t\u0131k > Yerle\u015Ftir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946816
+    m_Localized: "A\u011Fa\xE7 Fidan\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946817
+    m_Localized: "Mars'a uyarlanm\u0131\u015F gen\xE7 a\u011Fa\xE7. Sa\u011F t\u0131k
+      > Yerle\u015Ftir ile dik. Gezegen \u0131s\u0131s\u0131 ve suyu 10'u ge\xE7ince
+      b\xFCy\xFCr; olgun a\u011Fa\xE7 oksijen ve bitki \xFCretir, \xE7evresine \xE7im
+      yayar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946818
+    m_Localized: "Olgun a\u011Fa\xE7: saniyede +{0} bitki, +{1} oksijen. \xC7evresine
+      \xE7im yay\u0131yor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946819
+    m_Localized: "Fidan b\xFCy\xFCyor: %{0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946820
+    m_Localized: "Fidan b\xFCy\xFCyemiyor (%{0}): s\u0131cakl\u0131k {1}/{2}, su
+      {3}/{4}. Is\u0131t\u0131c\u0131 ve buz eritici kur."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946821
+    m_Localized: "Bitki \xF6rt\xFCs\xFC: {0} \xE7im k\xFCmesi, {1} \xE7i\xE7ek, {2}
+      a\u011Fa\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946822
+    m_Localized: "Gezegen de\u011Ferini ayarlar: /planet bitki 300 (oksijen, \u0131s\u0131,
+      bas\u0131n\xE7, biyok\xFCtle, su, bitki)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204473286656
+    m_Localized: Fauna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480960
+    m_Localized: "B\xF6cek Larvas\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480961
+    m_Localized: "Toprakl\u0131 kavanozda canl\u0131 larvalar. Ar\u0131 kovan\u0131,
+      kelebek bah\xE7esi ve ipek b\xF6ce\u011Fi \xE7iftli\u011Finin malzemesi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480962
+    m_Localized: Bal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480963
+    m_Localized: "Mars ar\u0131lar\u0131n\u0131n bal\u0131. A\xE7l\u0131\u011F\u0131
+      giderir ve hi\xE7 bozulmaz."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480964
+    m_Localized: "\u0130pek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480965
+    m_Localized: "\u0130pek b\xF6ce\u011Fi kozalar\u0131ndan \xE7ekilmi\u015F hafif
+      ve sa\u011Flam lif. \u0130leri ara\u015Ft\u0131rmalar\u0131n malzemesi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480966
+    m_Localized: "Larva Kulu\xE7kas\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480967
+    m_Localized: "Is\u0131tmal\u0131 cam kasa. Yerle\u015Ftir; birka\xE7 dakikada
+      bir b\xF6cek larvas\u0131 \xFCretir (E ile al)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480968
+    m_Localized: "Ar\u0131 Kovan\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480969
+    m_Localized: "Mars ar\u0131lar\u0131n\u0131n kovan\u0131. \xC7i\xE7ek ister (bitki
+      40). Bal \xFCretir, tozla\u015Fmayla bitki makinelerini %15 g\xFC\xE7lendirir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480970
+    m_Localized: "Kelebek Bah\xE7esi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480971
+    m_Localized: "Fileli \xE7i\xE7ek bah\xE7esi. Bitki 60 ve oksijen 30 ister. Oksijen
+      ekler, \xE7i\xE7ek yayar, larva \xFCretir; kelebekler \xE7ay\u0131rlara u\xE7ar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480972
+    m_Localized: "\u0130pek B\xF6ce\u011Fi \xC7iftli\u011Fi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480973
+    m_Localized: "Dut yaprakl\u0131 raflar. Bitki 100 ve \u0131s\u0131 10 ister.
+      Biyok\xFCtleyi art\u0131r\u0131r ve ipek \xFCretir (E ile al)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480974
+    m_Localized: "{0} \xE7al\u0131\u015F\u0131yor: saniyede +{1} biyok\xFCtle, bitki
+      makineleri %{2} daha g\xFC\xE7l\xFC (tozla\u015Fma)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480975
+    m_Localized: "{0} \xE7al\u0131\u015F\u0131yor: saniyede +{1} biyok\xFCtle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480976
+    m_Localized: "{0} bekliyor, b\xF6cekler ya\u015Fayam\u0131yor: {1}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480977
+    m_Localized: "B\xF6cekler: {0} \xE7al\u0131\u015Fan koloni, {1} u\xE7an b\xF6cek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099072
+    m_Localized: "Yarat\u0131c\u0131 mod a\xE7/kapat: her \u015Fey a\xE7\u0131k,
+      \xFCretim ve ara\u015Ft\u0131rma malzemesiz ve an\u0131nda"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099073
+    m_Localized: "Oyun h\u0131z\u0131n\u0131 ayarlar: /speed 5 (0.1\u201350); /speed
+      tek ba\u015F\u0131na normale d\xF6nd\xFCr\xFCr (/h\u0131z da olur)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099074
+    m_Localized: "Yarat\u0131c\u0131 mod a\xE7\u0131k: her \u015Fey a\xE7\u0131ld\u0131
+      ve maksimumda; \xFCretim ve ara\u015Ft\u0131rma malzemesiz ve an\u0131nda."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099075
+    m_Localized: "Yarat\u0131c\u0131 mod kapal\u0131: \xFCretim yine malzeme ve s\xFCre
+      istiyor (a\xE7\u0131lanlar a\xE7\u0131k kal\u0131r)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099076
+    m_Localized: "Oyun h\u0131z\u0131: \xD7{0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099077
+    m_Localized: "Kullan\u0131m: /speed 5 (0.1 ile 50 aras\u0131, /speed tek ba\u015F\u0131na
+      normale d\xF6nd\xFCr\xFCr)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194624
+    m_Localized: "{0}: \u015Fu an \xE7al\u0131\u015Fm\u0131yor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194625
+    m_Localized: "Hava {0}, saat {1:00}:{2:00}, ya\u011F\u0131\u015F olas\u0131l\u0131\u011F\u0131
+      %{3}. Gezegenin t\xFCm de\u011Ferleri mekikteki D\xFCnyala\u015Ft\u0131rma
+      Kontrol Merkezi'nde."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194626
+    m_Localized: "ya\u011Fmurlu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194627
+    m_Localized: bulutlu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194628
+    m_Localized: "a\xE7\u0131k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194629
+    m_Localized: "D\xFCnyala\u015Ft\u0131rma Kontrol Merkezi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194630
+    m_Localized: "Saati ayarlar: /time 18 (0\u201324); /time tek ba\u015F\u0131na
+      saati g\xF6sterir"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194631
+    m_Localized: "Bir g\xFCn\xFCn ka\xE7 dakika s\xFCrece\u011Fini ayarlar: /daylength
+      10"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194632
+    m_Localized: "Havay\u0131 ayarlar: /weather rain (ya\u011Fmur), clear (a\xE7\u0131k)
+      veya auto (otomatik)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194633
+    m_Localized: "Saat {0:00}:{1:00} (bir g\xFCn {2} dakika)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194634
+    m_Localized: "Hava: {0}  (ya\u011Fmur %{1}, bulut %{2}, ya\u011F\u0131\u015F
+      olas\u0131l\u0131\u011F\u0131 %{3})"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194635
+    m_Localized: "Mars'ta ya\u011Fmur ya\u011F\u0131yor! D\xFCnyala\u015Ft\u0131rma
+      i\u015Fe yar\u0131yor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131515125030912
+    m_Localized: "G\xF6rev b\xF6lgelerini listeler; /region 3 50 \xFC\xE7\xFCnc\xFC
+      b\xF6lgeyi %50 ye\u015Fil yapar, /region all 100 hepsini"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131515129225216
+    m_Localized: "B\xF6lgeler:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456320
+    m_Localized: Kontroller
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456321
+    m_Localized: "Tu\u015Flar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456322
+    m_Localized: Fare Hassasiyeti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456323
+    m_Localized: "Fareyi Ters \xC7evir (Dikey)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456324
+    m_Localized: "G\xF6rev Paneli"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456325
+    m_Localized: "B\xF6lge I\u015F\u0131k S\xFCtunlar\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456326
+    m_Localized: "Tu\u015F E\u011Fitimi (yeni oyunda)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456327
+    m_Localized: "\u0130leri"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650624
+    m_Localized: Geri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650625
+    m_Localized: Sol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650626
+    m_Localized: "Sa\u011F"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650627
+    m_Localized: "Ko\u015F"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650628
+    m_Localized: "Z\u0131pla"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650629
+    m_Localized: "Etkile\u015Fim (topla, a\xE7)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650630
+    m_Localized: Envanter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650631
+    m_Localized: Teknoloji Rehberi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650632
+    m_Localized: "Ara\u015Ft\u0131rma A\u011Fac\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650633
+    m_Localized: "B\xF6lge Haritas\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650634
+    m_Localized: "G\xF6rev Paneli"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650635
+    m_Localized: Sohbet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650636
+    m_Localized: "Kamera (1. / 3. \u015Fah\u0131s)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650637
+    m_Localized: "Bir tu\u015Fa bas\u2026 (Esc: vazge\xE7)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650638
+    m_Localized: "Varsay\u0131lana D\xF6nd\xFCr"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650639
+    m_Localized: "Fare: etrafa bakma \xB7 Esc: men\xFC (de\u011Fi\u015Ftirilemez).
+      K\u0131rm\u0131z\u0131 tu\u015Flar iki i\u015Fe atanm\u0131\u015F."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650640
+    m_Localized: "Hepsini B\u0131rak"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650641
+    m_Localized: "Kap doldu, baz\u0131 e\u015Fyalar sende kald\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009728
+    m_Localized: "G\xF6revler ve Ba\u015Far\u0131mlar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009729
+    m_Localized: "K\xF6m\xFCr jenerat\xF6r\xFCn\xFCn k\xF6m\xFCr\xFC bitti: E ile
+      a\xE7 ve i\xE7ine k\xF6m\xFCr koy."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009730
+    m_Localized: "K\xF6m\xFCr jenerat\xF6r\xFC \xE7al\u0131\u015F\u0131yor: {0} m
+      i\xE7indeki makineler %{1} daha h\u0131zl\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009731
+    m_Localized: "G\xFCne\u015F paneli enerji \xFCretiyor: {0} m i\xE7indeki makineler
+      %{1} daha h\u0131zl\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009732
+    m_Localized: "G\xFCne\u015F paneli \u015Fu an \xE7al\u0131\u015Fm\u0131yor: g\xFCne\u015F
+      batm\u0131\u015F."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009733
+    m_Localized: "{0} bekliyor: b\xF6cekler nefes alam\u0131yor. Onu bir oksijen
+      jenerat\xF6r\xFCn\xFCn mavi alan\u0131na ta\u015F\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009734
+    m_Localized: "Canl\u0131lar oksijen ister: bunu bir oksijen jenerat\xF6r\xFCn\xFCn
+      mavi alan\u0131na yerle\u015Ftir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009735
+    m_Localized: "Oksijenin azal\u0131yor: meki\u011Fin ya da bir oksijen jenerat\xF6r\xFCn\xFCn
+      mavi alan\u0131na d\xF6n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009736
+    m_Localized: "Oksijen bitmek \xFCzere! Hemen bir oksijen alan\u0131na d\xF6n
+      ya da oksijen t\xFCp\xFC kullan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009737
+    m_Localized: "Susad\u0131n: bir su kesesi i\xE7."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009738
+    m_Localized: "Susuzluktan bay\u0131lmak \xFCzeresin! Bir su kesesi i\xE7."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009739
+    m_Localized: "Ac\u0131kt\u0131n: bir yemek paketi ye."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009740
+    m_Localized: "A\xE7l\u0131ktan bay\u0131lmak \xFCzeresin! Bir \u015Fey ye."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009741
+    m_Localized: BAYILDIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009742
+    m_Localized: Oksijenin bitti.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009743
+    m_Localized: "Susuzluktan bay\u0131ld\u0131n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009744
+    m_Localized: "A\xE7l\u0131ktan bay\u0131ld\u0131n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009745
+    m_Localized: "\xDCzerindeki her \u015Fey kayboldu. \u0130ni\u015F noktas\u0131nda
+      uyan\u0131yorsun\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009746
+    m_Localized: "Yeniden do\u011Fdun. Envanterindeki e\u015Fyalar kayboldu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177856
+    m_Localized: "Al\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177857
+    m_Localized: "Koy\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177858
+    m_Localized: "B\xF6l\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177859
+    m_Localized: Al
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177860
+    m_Localized: Koy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177861
+    m_Localized: "B\xF6l"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177862
+    m_Localized: "T\xFCm\xFC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6933827233505280
+    m_Localized: "FPS G\xF6stergesi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6956993620205568
+    m_Localized: "A\u011Fa\xE7lar oksijen alan\u0131n\u0131n d\u0131\u015F\u0131nda
+      hen\xFCz yeti\u015Femez: gezegenin oksijeni en az {0} olmal\u0131. \u015Eimdilik
+      fidan\u0131 bir oksijen jenerat\xF6r\xFCn\xFCn mavi alan\u0131na dik."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6956993620205569
+    m_Localized: "Fidan b\xFCy\xFCyemiyor (%{0}): buras\u0131 oksijen alan\u0131n\u0131n
+      d\u0131\u015F\u0131nda ve gezegenin oksijeni {1}/{2}. Oksijeni y\xFCkselt ya
+      da fidan\u0131 bir oksijen jenerat\xF6r\xFCn\xFCn alan\u0131na dik."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951104
+    m_Localized: "\xC7ok Oyunculu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951105
+    m_Localized: "\xC7OK OYUNCULU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951106
+    m_Localized: "Ad\u0131n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951107
+    m_Localized: "Arkada\u015F\u0131n\u0131n oyununa kat\u0131l"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951108
+    m_Localized: Davet kodu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951109
+    m_Localized: "Kat\u0131l"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951110
+    m_Localized: "Kendi d\xFCnyan\u0131 arkada\u015Flar\u0131na a\xE7 (en fazla 4
+      oyuncu)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951111
+    m_Localized: "Yeni D\xFCnya Kur"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951112
+    m_Localized: "Kay\u0131tl\u0131 D\xFCnyay\u0131 A\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951113
+    m_Localized: "Oyunun i\xE7indeyken de Esc > Arkada\u015Flar\u0131 Davet Et ile
+      d\xFCnyan\u0131 a\xE7abilirsin. Kurucu oyunu kaydeder; kurucu \xE7\u0131k\u0131nca
+      oturum biter."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951114
+    m_Localized: "\xD6nce arkada\u015F\u0131n\u0131n verdi\u011Fi davet kodunu yaz."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951115
+    m_Localized: "Ad\u0131n 2-16 karakter olmal\u0131 (harf, rakam, bo\u015Fluk,
+      _ veya -)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951116
+    m_Localized: "Arkada\u015F\u0131n\u0131n d\xFCnyas\u0131na ba\u011Flan\u0131l\u0131yor..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951117
+    m_Localized: "D\xFCnyan arkada\u015Flar\u0131na a\xE7\u0131l\u0131yor..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951118
+    m_Localized: "A\xE7\u0131l\u0131yor..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951119
+    m_Localized: "D\xFCnyan a\xE7\u0131ld\u0131! Davet kodu: {0} (panoya kopyaland\u0131).
+      Arkada\u015Flar\u0131n Ana Men\xFC > \xC7ok Oyunculu > Kat\u0131l ile girebilir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951120
+    m_Localized: "Oyuna kat\u0131ld\u0131n! ({0}/{1} oyuncu)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951121
+    m_Localized: "Bu kodla a\xE7\u0131k bir oyun bulunamad\u0131. Kodu kontrol et."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951122
+    m_Localized: Bu oyun dolu (en fazla 4 oyuncu).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951123
+    m_Localized: "\xC7evrimi\xE7i servislere ba\u011Flan\u0131lamad\u0131. \u0130nternet
+      ba\u011Flant\u0131n\u0131 kontrol et."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951124
+    m_Localized: "Ba\u011Flant\u0131 kurulamad\u0131: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951125
+    m_Localized: "Kurucuyla ba\u011Flant\u0131 koptu. Ana men\xFCye d\xF6n\xFCl\xFCyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951126
+    m_Localized: "\xC7evrimi\xE7i oturum kapand\u0131; d\xFCnyanda tek ba\u015F\u0131na
+      devam ediyorsun."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951127
+    m_Localized: "{0} oyuna kat\u0131ld\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951128
+    m_Localized: "{0} oyundan ayr\u0131ld\u0131."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951129
+    m_Localized: "Arkada\u015Flar\u0131 Davet Et"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951130
+    m_Localized: "Kod: {0} \xB7 Kopyala"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951131
+    m_Localized: "Davet kodu kopyaland\u0131: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951132
+    m_Localized: "\u25CF \xC7evrimi\xE7i \xB7 Kod {0} \xB7 {1}/{2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951133
+    m_Localized: "\u25CF \xC7evrimi\xE7i \xB7 {0}/{1} oyuncu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951134
+    m_Localized: "Oyunu yaln\u0131zca d\xFCnyan\u0131n kurucusu kaydedebilir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951135
+    m_Localized: "\xC7evrimi\xE7i oyunda oyun h\u0131z\u0131n\u0131 yaln\u0131zca
+      kurucu de\u011Fi\u015Ftirebilir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7007709378371584
+    m_Localized: "Men\xFC"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

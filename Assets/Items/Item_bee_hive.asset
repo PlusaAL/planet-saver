@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08a6638a94d14c1d983ae613bda2fe7, type: 3}
+  m_Name: Item_bee_hive
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: bee_hive
+  nameKey: item.bee_hive
+  descriptionKey: desc.bee_hive
+  icon: {fileID: 21300000, guid: 819ce428098304a23b2ee3735a9785d5, type: 3}
+  category: 9
+  maxStack: 1
+  useEffect: 0
+  shelfLifeMinutes: 0
+  worldPrefab: {fileID: 5316996133082038372, guid: ab90e5cece95e40bcb5d524b147d07ec, type: 3}
+  placePrefab: {fileID: 6278138633811884364, guid: 11f6a70d54551474b80a3eb47764ca6e, type: 3}

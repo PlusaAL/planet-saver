@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dec36287c7b94c85bf56754bb536c46, type: 3}
+  m_Name: SoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SoundLibrary
+  entries:
+  - id: wind_loop
+    clips:
+    - {fileID: 8300000, guid: dc40409fb9d34432592459057b75c3e5, type: 3}
+    volume: 0.135
+  - id: step_sand
+    clips:
+    - {fileID: 8300000, guid: 988bcd4ed835d4aea8b0d3dea3bf6ccb, type: 3}
+    - {fileID: 8300000, guid: 71b020ef4f48448a3add33c0fb3a19c3, type: 3}
+    - {fileID: 8300000, guid: 8b0751fabef534a16a6ec8a22ce919b0, type: 3}
+    - {fileID: 8300000, guid: e0e9cc4c3186846cb951af42fe74061d, type: 3}
+    volume: 0.126
+  - id: step_metal
+    clips:
+    - {fileID: 8300000, guid: 272cb6005b5c74326b5aface4613a842, type: 3}
+    - {fileID: 8300000, guid: a23faee986a8340e2acc616af49e7738, type: 3}
+    - {fileID: 8300000, guid: da9817d7ebbf2479093c6f1d0ede1acc, type: 3}
+    volume: 0.1125
+  - id: land
+    clips:
+    - {fileID: 8300000, guid: 4d6817a1b03ef4a10b2e36efed6a3c66, type: 3}
+    volume: 0.1575
+  - id: hum_loop
+    clips:
+    - {fileID: 8300000, guid: 1fdc6ca017c284d2da6b8c78c81b4649, type: 3}
+    volume: 0.1575
+  - id: softhum_loop
+    clips:
+    - {fileID: 8300000, guid: 93d3665d2ac5649acadca495dc7a4b93, type: 3}
+    volume: 0.135
+  - id: buzz_loop
+    clips:
+    - {fileID: 8300000, guid: 21cb87ff1e9c540cc89246eeeaff570a, type: 3}
+    volume: 0.126
+  - id: drill_loop
+    clips:
+    - {fileID: 8300000, guid: c989a4a64a8ab4c5dbb4ab7bd0b3633d, type: 3}
+    volume: 0.1575
+  - id: steam_loop
+    clips:
+    - {fileID: 8300000, guid: fbe81de5afeef401386a9b8b9cc6391e, type: 3}
+    volume: 0.1125
+  - id: bubble_loop
+    clips:
+    - {fileID: 8300000, guid: 7f4a8847dc5c044598962e784f3bd0e1, type: 3}
+    volume: 0.135
+  - id: place
+    clips:
+    - {fileID: 8300000, guid: a4964102c762b4f06890fe2619467572, type: 3}
+    volume: 0.225
+  - id: pickup
+    clips:
+    - {fileID: 8300000, guid: ea2cc0c4b983d4e309a5787979304c9a, type: 3}
+    volume: 0.144
+  - id: drop
+    clips:
+    - {fileID: 8300000, guid: b90cf27deb7d64adda996e2982f0ecc0, type: 3}
+    volume: 0.1575
+  - id: harvest
+    clips:
+    - {fileID: 8300000, guid: 0c28c1673f96c4cb79ddc79210427fd3, type: 3}
+    - {fileID: 8300000, guid: 96b15af88dea745bb92cc2e762ccbbe1, type: 3}
+    - {fileID: 8300000, guid: 02a1d30c137c24841be801628c24a931, type: 3}
+    volume: 0.17999999
+  - id: harvest_break
+    clips:
+    - {fileID: 8300000, guid: a758e21a9787d471196bfa3ccdc1906f, type: 3}
+    volume: 0.20249999
+  - id: craft
+    clips:
+    - {fileID: 8300000, guid: 06a772e61707c40fdae8085760e7113b, type: 3}
+    volume: 0.1575
+  - id: error
+    clips:
+    - {fileID: 8300000, guid: 1b12db133ed964025865fffaeaca95bf, type: 3}
+    volume: 0.1125
+  - id: research_done
+    clips:
+    - {fileID: 8300000, guid: 4d4237ba0ae9846e88645c38d4958b13, type: 3}
+    volume: 0.1575
+  - id: ui_click
+    clips:
+    - {fileID: 8300000, guid: 98671c74c6a5b4152820f1080b20aac2, type: 3}
+    volume: 0.099
+  - id: ui_open
+    clips:
+    - {fileID: 8300000, guid: 4350ed6298826435d8014a1c5958f3d2, type: 3}
+    volume: 0.089999996
+  - id: ui_close
+    clips:
+    - {fileID: 8300000, guid: 6298221a95b614df38d23fef847925a8, type: 3}
+    volume: 0.081
+  - id: teleport
+    clips:
+    - {fileID: 8300000, guid: c7c4338e893c643579a8b37c88974325, type: 3}
+    volume: 0.144
+  - id: produce
+    clips:
+    - {fileID: 8300000, guid: 4d3d547635dd7403f8c182dd6fce27cd, type: 3}
+    volume: 0.135
+  - id: grown
+    clips:
+    - {fileID: 8300000, guid: ffce864b33cdf4dcbbe7ea517d1a9108, type: 3}
+    volume: 0.135
+  - id: open
+    clips:
+    - {fileID: 8300000, guid: 595251d3a556f4902b6ab3e60fabd3c4, type: 3}
+    volume: 0.144
+  - id: consume
+    clips:
+    - {fileID: 8300000, guid: e5721eaf10def488e9b638da14592af1, type: 3}
+    volume: 0.135
+  - id: rain_loop
+    clips:
+    - {fileID: 8300000, guid: 547b11f554a0f4769b20684f0d0373bb, type: 3}
+    volume: 0.17999999
+  - id: fire_loop
+    clips:
+    - {fileID: 8300000, guid: 8fbc5a352a6104db6b34217188a74e1b, type: 3}
+    volume: 0.1575
+  - id: achievement
+    clips:
+    - {fileID: 8300000, guid: f28d1ca86ede74ad0889e925b55dcfcd, type: 3}
+    volume: 0.17099999

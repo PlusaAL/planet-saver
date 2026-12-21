@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08a6638a94d14c1d983ae613bda2fe7, type: 3}
+  m_Name: Item_flower_field
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: flower_field
+  nameKey: item.flower_field
+  descriptionKey: desc.flower_field
+  icon: {fileID: 21300000, guid: 2385f89d3dfd74508aaf4765cc7a6918, type: 3}
+  category: 9
+  maxStack: 1
+  useEffect: 0
+  shelfLifeMinutes: 0
+  worldPrefab: {fileID: 8293019836869796759, guid: f805845af0cab403d93c928eb030435c, type: 3}
+  placePrefab: {fileID: 2733403958263012159, guid: be5c9226d46a145ffb865be442942f27, type: 3}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08a6638a94d14c1d983ae613bda2fe7, type: 3}
+  m_Name: Ore_Geode
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: geode
+  nameKey: resource.geode
+  descriptionKey: desc.geode
+  icon: {fileID: 21300000, guid: 847a6b79680704254b6f3ef8c779c04a, type: 3}
+  category: 0
+  maxStack: 5
+  useEffect: 0
+  shelfLifeMinutes: 0
+  worldPrefab: {fileID: 7320870155858192308, guid: 410c5019a39d8460aae9b7395d7ff79f, type: 3}
+  placePrefab: {fileID: 0}

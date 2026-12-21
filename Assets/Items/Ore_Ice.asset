@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08a6638a94d14c1d983ae613bda2fe7, type: 3}
+  m_Name: Ore_Ice
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: ice
+  nameKey: resource.ice
+  descriptionKey: desc.ice
+  icon: {fileID: 21300000, guid: 03fc1707b8da0492a81d51e5df52f459, type: 3}
+  category: 0
+  maxStack: 5
+  useEffect: 0
+  shelfLifeMinutes: 0
+  worldPrefab: {fileID: 1349210721407142400, guid: f533198a43b224a798f843ccc36e5650, type: 3}
+  placePrefab: {fileID: 0}

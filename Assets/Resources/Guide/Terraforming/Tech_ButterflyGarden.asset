@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f200ea7455734c15a6ecdb52ce3a249, type: 3}
+  m_Name: Tech_ButterflyGarden
+  m_EditorClassIdentifier: Assembly-CSharp::TerraformingTech
+  id: butterfly_garden
+  displayName: "Kelebek Bah\xE7esi"
+  nameKey: 
+  description: "Fileli \xE7i\xE7ek bah\xE7esinde kelebek yeti\u015Ftirir. Bitki 60
+    ve oksijen 30 ister; \xE7evresine \xE7i\xE7ek yayar, kelebekler yumurtlar (larva
+    \xFCretir). Kelebekler bitki 150'den sonra yabani \xE7i\xE7eklere de u\xE7ar."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 6
+  ingredients:
+  - item: {fileID: 11400000, guid: d8fbedc7f9c464e7faffd101902dad43, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: a5b7e73291d48498aab4f32badeaf580, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: a3ff31e8222444d70b73d795013d172d, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 855e5632a22f64d60bfdd58dc1ae7053, type: 2}
+    amount: 6
+  station: {fileID: 11400000, guid: d6d9b2c2529d248e791b2a49e01ae4b0, type: 2}
+  startsUnlocked: 1
+  hideNameWhenLocked: 0
+  requirements: []
+  lockedHint: 
+  category: 0
+  planetEffect: "Tozla\u015Fmayla bitki makinelerini %10 g\xFC\xE7lendirir, oksijen
+    ve biyok\xFCtle ekler."
+  planetEffectKey: 
+  effectStat: 0
+  effectPerSecond: 0.25
+  startsResearched: 1
+  machineItem: {fileID: 11400000, guid: 1a08c59770f5a4aaebed3a755f355f60, type: 2}

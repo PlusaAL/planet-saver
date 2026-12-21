@@ -1,0 +1,145 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &9089319287390198848
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6360861457612036868}
+  - component: {fileID: 4417416784846522140}
+  - component: {fileID: 2811037175824914677}
+  m_Layer: 0
+  m_Name: WeatherStation
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6360861457612036868
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9089319287390198848}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8924403668746028785}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &4417416784846522140
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9089319287390198848}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.7504259, y: 1.5852675, z: 0.7488781}
+  m_Center: {x: 0, y: 0.7926338, z: 0}
+--- !u!114 &2811037175824914677
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9089319287390198848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1988a617b89be4322b124c11f214f54c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MachineInfo
+  kind: 1
+  nameKey: item.weather_station
+--- !u!1001 &8958610354505621786
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6360861457612036868}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 158.60413
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 158.60413
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 158.60413
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.7926338
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+      propertyPath: m_Name
+      value: Model
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+--- !u!4 &8924403668746028785 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ea640dd37a29e45fe918d6960c58e660, type: 3}
+  m_PrefabInstance: {fileID: 8958610354505621786}
+  m_PrefabAsset: {fileID: 0}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08a6638a94d14c1d983ae613bda2fe7, type: 3}
+  m_Name: Item_butterfly_garden
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: butterfly_garden
+  nameKey: item.butterfly_garden
+  descriptionKey: desc.butterfly_garden
+  icon: {fileID: 21300000, guid: 3bf2edbb1724a41a38e0069ae365d500, type: 3}
+  category: 9
+  maxStack: 1
+  useEffect: 0
+  shelfLifeMinutes: 0
+  worldPrefab: {fileID: 7979563543598553536, guid: 7e836af1935924add93e811d43a0bf2f, type: 3}
+  placePrefab: {fileID: 4107007934962153154, guid: 63fe2a6fb026b463ea6c2b665127d388, type: 3}

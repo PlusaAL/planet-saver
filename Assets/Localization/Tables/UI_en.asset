@@ -1,0 +1,2148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 1bb439f3587514b36879c48d0ef2b707, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3891257344
+    m_Localized: New Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3899645952
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840256
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840257
+    m_Localized: Quit Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840258
+    m_Localized: No saved game yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840259
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840260
+    m_Localized: Changes apply instantly and are saved.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840261
+    m_Localized: Audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840262
+    m_Localized: Display
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840263
+    m_Localized: Graphics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840264
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840265
+    m_Localized: Master Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840266
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840267
+    m_Localized: Sound Effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840268
+    m_Localized: Resolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840269
+    m_Localized: Display Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840270
+    m_Localized: Fullscreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840271
+    m_Localized: Windowed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840272
+    m_Localized: V-Sync
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840273
+    m_Localized: Frame Rate Limit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840274
+    m_Localized: Quality Preset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840275
+    m_Localized: Texture Quality
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840276
+    m_Localized: View Distance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840277
+    m_Localized: Shadow Quality
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840278
+    m_Localized: Anti-Aliasing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840279
+    m_Localized: Render Scale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840280
+    m_Localized: Post-Processing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840281
+    m_Localized: Low
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840282
+    m_Localized: Medium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840283
+    m_Localized: High
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840284
+    m_Localized: Ultra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840285
+    m_Localized: Custom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840286
+    m_Localized: Near
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840287
+    m_Localized: Medium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840288
+    m_Localized: Far
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840289
+    m_Localized: Very Far
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840290
+    m_Localized: On
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840291
+    m_Localized: Off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840292
+    m_Localized: Unlimited
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840293
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840294
+    m_Localized: Game Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840295
+    m_Localized: Quit Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840296
+    m_Localized: Are you sure you want to quit?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840297
+    m_Localized: Yes, Quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840298
+    m_Localized: No
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840299
+    m_Localized: Loading
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065216860160
+    m_Localized: N
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065225248768
+    m_Localized: E
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065225248769
+    m_Localized: S
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065225248770
+    m_Localized: W
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361362755584
+    m_Localized: Inventory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361366949888
+    m_Localized: Character
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361366949889
+    m_Localized: Drag to rotate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361366949890
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649790468096
+    m_Localized: Choose Your Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662400
+    m_Localized: This is the name shown in chat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662401
+    m_Localized: Your name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662402
+    m_Localized: '2-16 characters: letters, numbers, spaces, _ or -'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662403
+    m_Localized: Start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662404
+    m_Localized: 'Type a message (commands: /help)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662405
+    m_Localized: '{0} joined the game.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662406
+    m_Localized: 'Unknown command: {0}. Type /help for commands.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662407
+    m_Localized: You don't have permission to use this command.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662408
+    m_Localized: 'Available commands:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662409
+    m_Localized: 'Fly mode on. Q: up, E: down, Shift: faster.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662410
+    m_Localized: Fly mode off.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662411
+    m_Localized: Shows this list
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662412
+    m_Localized: Fly mode on/off (Q up, E down, Shift faster)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662413
+    m_Localized: Opens/closes the list of ores and chests on the map
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662414
+    m_Localized: Map Objects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662415
+    m_Localized: 'Click: show / hide locations'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662416
+    m_Localized: Ores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662417
+    m_Localized: Chests
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662418
+    m_Localized: Iron
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662419
+    m_Localized: Ice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662420
+    m_Localized: Copper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662421
+    m_Localized: Silicon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662422
+    m_Localized: Chest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415486267392
+    m_Localized: Collect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461696
+    m_Localized: Open
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461697
+    m_Localized: Pick up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461698
+    m_Localized: Inventory is full.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461699
+    m_Localized: Drag outside the window to drop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461700
+    m_Localized: CHEST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461701
+    m_Localized: Take All
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461702
+    m_Localized: Fills hunger, thirst, stamina and oxygen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461703
+    m_Localized: Removes the ores and places them at new spots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461704
+    m_Localized: Removes the chests and places them at new spots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461705
+    m_Localized: Refills every chest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461706
+    m_Localized: All bars refilled.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461707
+    m_Localized: Ores respawned at new spots.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461708
+    m_Localized: Chests respawned at new spots.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461709
+    m_Localized: Refilled {0} chests.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 678941646905344
+    m_Localized: SHUTTLE STORAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 678941646905345
+    m_Localized: Shuttle Storage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084430692352
+    m_Localized: Coal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886656
+    m_Localized: Lithium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886657
+    m_Localized: Oxygen Tank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886658
+    m_Localized: Food Ration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886659
+    m_Localized: Water Pouch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886660
+    m_Localized: Circuit Board
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382784
+    m_Localized: spoiled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382785
+    m_Localized: Resource
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382786
+    m_Localized: Food
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382787
+    m_Localized: Drink
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382788
+    m_Localized: Equipment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382789
+    m_Localized: Component
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382790
+    m_Localized: Expires in {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577088
+    m_Localized: Spoiled! This item can no longer be used.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577089
+    m_Localized: 'Right-click: Use or Drop'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577090
+    m_Localized: 'Right-click: Drop'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577091
+    m_Localized: Use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577092
+    m_Localized: Drop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577093
+    m_Localized: Can't use this right now
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577094
+    m_Localized: Used {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577095
+    m_Localized: This item has spoiled and can't be used
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577096
+    m_Localized: The iron ore that makes Mars red. Used for panels, hulls and structures.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577097
+    m_Localized: Frozen water. Melted for drinking water, split for oxygen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577098
+    m_Localized: A conductive metal used for wiring, circuits and motors.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577099
+    m_Localized: A semiconductor refined from sand and rock. The basis of chips and
+      solar panels.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577100
+    m_Localized: Flammable carbon rock. A source of fuel and heat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577101
+    m_Localized: A light metal. The main material of rechargeable batteries.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577102
+    m_Localized: Compressed oxygen. Use it to refill your oxygen completely.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577103
+    m_Localized: Vacuum-sealed ration. Use it to fully satisfy your hunger.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577104
+    m_Localized: Drinking water pouch. Use it to fully quench your thirst.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577105
+    m_Localized: An electronic circuit board for repairs and crafting.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902562754560
+    m_Localized: TECHNOLOGY GUIDE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948864
+    m_Localized: CRAFTING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948865
+    m_Localized: STATIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948866
+    m_Localized: TERRAFORMING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948867
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948868
+    m_Localized: 'Tech Level: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948869
+    m_Localized: Basic Crafting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948870
+    m_Localized: Tools & Equipment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948871
+    m_Localized: Production Stations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948872
+    m_Localized: Structures & Base Parts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948873
+    m_Localized: Energy Systems
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948874
+    m_Localized: Advanced Technology
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948875
+    m_Localized: Basic Workbench
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948876
+    m_Localized: Advanced Workbench
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948877
+    m_Localized: Biology Lab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948878
+    m_Localized: Technology Lab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948879
+    m_Localized: Special Stations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948880
+    m_Localized: Oxygen Production
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948881
+    m_Localized: Heating
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948882
+    m_Localized: Atmospheric Pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948883
+    m_Localized: Biological Growth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948884
+    m_Localized: Water Formation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948885
+    m_Localized: Vegetation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948886
+    m_Localized: Advanced Terraforming
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948887
+    m_Localized: Nothing in this category yet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948888
+    m_Localized: Effect on the planet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948889
+    m_Localized: '{0}: +{1} / s'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948890
+    m_Localized: 'now: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948891
+    m_Localized: not measured yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948892
+    m_Localized: Required materials
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948893
+    m_Localized: Build materials
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948894
+    m_Localized: No materials needed.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948895
+    m_Localized: 'You have: {0}/{1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948896
+    m_Localized: You have all the materials.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948897
+    m_Localized: Some materials are missing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948898
+    m_Localized: Produces
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948899
+    m_Localized: Production station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948900
+    m_Localized: 'No station needed: made by hand.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948901
+    m_Localized: Station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948902
+    m_Localized: Made by hand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948903
+    m_Localized: Made here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948904
+    m_Localized: No recipes use this station yet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948905
+    m_Localized: Unlock condition
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948906
+    m_Localized: Unlocked from the start.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948907
+    m_Localized: Unlocks as you progress.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948908
+    m_Localized: Reach tech level {0} (now {1})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948909
+    m_Localized: 'Unlock first: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948910
+    m_Localized: Raise the planet's {0} to at least {1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948911
+    m_Localized: ???
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948912
+    m_Localized: Locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948913
+    m_Localized: Unlocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948914
+    m_Localized: Researchable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948915
+    m_Localized: Craftable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948916
+    m_Localized: Active
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948917
+    m_Localized: oxygen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948918
+    m_Localized: heat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948919
+    m_Localized: pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948920
+    m_Localized: biomass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948921
+    m_Localized: water
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948922
+    m_Localized: plants
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948923
+    m_Localized: terraform index
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948924
+    m_Localized: 'Sets the tech level: /techlevel 3'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948925
+    m_Localized: Unlocks the whole guide and finishes all research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948926
+    m_Localized: 'Tech level: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948927
+    m_Localized: Unlocked every recipe and technology in the guide.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050240
+    m_Localized: Aluminium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050241
+    m_Localized: Sulfur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050242
+    m_Localized: Nickel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050243
+    m_Localized: Titanium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050244
+    m_Localized: A light, rust-free metal for tanks, casings and frames.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050245
+    m_Localized: A yellow mineral from volcanic areas. Raw material for chemicals
+      and greenhouse gases.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050246
+    m_Localized: A tough metal used in battery electrodes and stainless alloys.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244544
+    m_Localized: A very strong, light metal for advanced tools and machine parts.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244545
+    m_Localized: Grass Seed Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244546
+    m_Localized: Flower Seed Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244547
+    m_Localized: Hardy grass seeds. Will be used for the first plant cover in terraforming.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244548
+    m_Localized: Colourful flower seeds. Can be planted as the plant cover grows.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244549
+    m_Localized: Seed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2863106194661376
+    m_Localized: Teleport
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2863106203049984
+    m_Localized: Shuttle Interior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2863106203049985
+    m_Localized: Outside
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225728
+    m_Localized: Storage Locker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225729
+    m_Localized: Storage Locker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225730
+    m_Localized: A 9-slot locker. Right-click > Place to set it down in front of
+      you, open it with E.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225731
+    m_Localized: Furniture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225732
+    m_Localized: Place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225733
+    m_Localized: Placed {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225734
+    m_Localized: No room here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320934350848
+    m_Localized: Flashlight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545152
+    m_Localized: An LED torch. Right-click > Use turns it on and off; it lights where
+      you look.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545153
+    m_Localized: Advanced Drill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545154
+    m_Localized: A titanium-bit drill. While it is in your inventory, every ore you
+      collect gives +1.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545155
+    m_Localized: Floor Panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545156
+    m_Localized: 'An iron floor plate. Right-click > Place: it lies flat on the square
+      in front of you; side by side they make a level platform.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545157
+    m_Localized: Wall Panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545158
+    m_Localized: 'An iron wall with an aluminium frame. Right-click > Place: it stands
+      on the edge of your square that you face.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545159
+    m_Localized: Coal Generator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545160
+    m_Localized: 'Placeable coal generator. Open it with E and put coal in: each
+      piece burns for 4 minutes and machines within 16 m work 30% faster.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545161
+    m_Localized: Solar Panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545162
+    m_Localized: 'Placeable solar panel. Makes power by day: machines within 14 m
+      work 20% faster. Also used for the orbital mirror.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545163
+    m_Localized: Lithium Battery
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545164
+    m_Localized: A lithium-nickel energy store. Needed for the exoskeleton, the advanced
+      suit and the orbital mirror.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545165
+    m_Localized: Tool
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545166
+    m_Localized: Part
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545167
+    m_Localized: Craft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545168
+    m_Localized: Build
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545169
+    m_Localized: Built
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545170
+    m_Localized: Crafted {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545171
+    m_Localized: '{0} built'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545172
+    m_Localized: This recipe is still locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545173
+    m_Localized: 'Build the station first: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545174
+    m_Localized: Missing materials
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545175
+    m_Localized: No room in the inventory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545176
+    m_Localized: This recipe makes no item
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739456
+    m_Localized: Paused
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739457
+    m_Localized: Resume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739458
+    m_Localized: Save Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739459
+    m_Localized: Load Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739460
+    m_Localized: Main Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739461
+    m_Localized: Quit Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739462
+    m_Localized: Unsaved progress will be lost. Are you sure?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739463
+    m_Localized: Yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739464
+    m_Localized: No
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739465
+    m_Localized: Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739466
+    m_Localized: Delete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739467
+    m_Localized: Save Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739468
+    m_Localized: Continue From Save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739469
+    m_Localized: Slot {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739470
+    m_Localized: Empty slot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739471
+    m_Localized: Click to save here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739472
+    m_Localized: "{0}  \u2022  Play time {1}  \u2022  {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739473
+    m_Localized: Inside the shuttle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739474
+    m_Localized: Mars surface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739475
+    m_Localized: Name Your Save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739476
+    m_Localized: Save name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739477
+    m_Localized: This will overwrite "{0}" in this slot.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739478
+    m_Localized: Save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739479
+    m_Localized: 'Game saved: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739480
+    m_Localized: Saving failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739481
+    m_Localized: No saved games yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739482
+    m_Localized: Delete the save "{0}"?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739483
+    m_Localized: Save {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739484
+    m_Localized: '{0} h {1} min'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739485
+    m_Localized: '{0} min'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739486
+    m_Localized: '{0} must be built'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739487
+    m_Localized: 'Save loaded: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825124773888
+    m_Localized: Machine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968192
+    m_Localized: Inspect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968193
+    m_Localized: Use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968194
+    m_Localized: Oxygen Generator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968195
+    m_Localized: Releases oxygen into the atmosphere and makes a breathable area
+      around itself. Right-click > Place.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968196
+    m_Localized: Heater
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968197
+    m_Localized: Slowly raises the planet's surface temperature. Right-click > Place.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968198
+    m_Localized: Gas Releaser
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968199
+    m_Localized: Raises the atmospheric pressure with greenhouse gases. Right-click
+      > Place.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968200
+    m_Localized: Microbe Unit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968201
+    m_Localized: Raises the biomass and makes a food pack every few minutes (take
+      it with E). Right-click > Place.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968202
+    m_Localized: Ice Melter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968203
+    m_Localized: Raises the planet's water and fills a water pouch every few minutes
+      (take it with E). Right-click > Place.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968204
+    m_Localized: Planetary Drill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968205
+    m_Localized: Digs up a random ore every few minutes into its storage (open it
+      with E). Right-click > Place.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968206
+    m_Localized: Weather Station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968207
+    m_Localized: Measures the planet's values; read them with E. Right-click > Place.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968208
+    m_Localized: Satellite Station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968209
+    m_Localized: 'Links to the satellites: while it stands, terraforming technologies
+      can be researched in the guide. Right-click > Place.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968210
+    m_Localized: Ceiling Panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968211
+    m_Localized: A ceiling plate with light slots for building a base.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968212
+    m_Localized: '{0} is running: +{1} {2} per second'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968213
+    m_Localized: 'Satellite link online: you can research terraforming technologies
+      in the guide (B).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968214
+    m_Localized: 'Weather station readings:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968215
+    m_Localized: Research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968216
+    m_Localized: 'Researched {0}: it can be crafted now'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968217
+    m_Localized: Crafted {0}. Set it up with right-click > Place in the inventory.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968218
+    m_Localized: Place a Satellite Station to research (Structures)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862656
+    m_Localized: Lab Wall Panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862657
+    m_Localized: A lab wall with a light strip and window. Right-click > Place (stands
+      on an edge). Every lab panel speeds research up by 2%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862658
+    m_Localized: Lab Floor Panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862659
+    m_Localized: A white lab floor. Right-click > Place (lies on the grid). Every
+      lab panel speeds research up by 2%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862660
+    m_Localized: Lab Ceiling Panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862661
+    m_Localized: 'A ceiling plate with a lamp: it rests on the walls and lights the
+      room. Speeds research up by 2%.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862662
+    m_Localized: Lab Workbench
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862663
+    m_Localized: A lab workbench. Right-click > Place; E opens the technology guide
+      and the research tree. Speeds research up by 15%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862664
+    m_Localized: BioCore Server
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862665
+    m_Localized: BioCore server. Right-click > Place. Speeds research up by 15% +
+      35% (up to 2 servers); E shows the running research.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862666
+    m_Localized: DSU-1 Detector Module
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862667
+    m_Localized: DSU-1 detector. Right-click > Place; E scans 250 m, counts the ores
+      and marks the kind you pick on the screen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862668
+    m_Localized: Sterilization Chamber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862669
+    m_Localized: Sterilization chamber (5 slots). Food, water and oxygen tanks inside
+      become fresh in 30 seconds, even spoiled ones.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862670
+    m_Localized: Liquid Nitrogen Tank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862671
+    m_Localized: Liquid nitrogen tank (9 slots). Nothing stored inside spoils.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042112
+    m_Localized: Research Tree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042113
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042114
+    m_Localized: 'Research speed: {0}%'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042115
+    m_Localized: 'Researching: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042116
+    m_Localized: No research running. Pick a node in the tree.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042117
+    m_Localized: '{0} left'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042118
+    m_Localized: Done
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042119
+    m_Localized: In progress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042120
+    m_Localized: Available
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042121
+    m_Localized: Locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042122
+    m_Localized: Start Research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042123
+    m_Localized: Cancel Research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042124
+    m_Localized: Research cancelled, materials returned.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042125
+    m_Localized: Completed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042126
+    m_Localized: 'Research started: {0}. It advances while you play.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042127
+    m_Localized: 'Research complete: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042128
+    m_Localized: Requires
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236416
+    m_Localized: No prerequisites
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236417
+    m_Localized: A placed Satellite Station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236418
+    m_Localized: Cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236419
+    m_Localized: No materials needed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236420
+    m_Localized: Time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236421
+    m_Localized: '{0}  ({1} at your speed)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236422
+    m_Localized: Each placed lab item (workbench, server, detector, chamber, tank)
+      speeds research up by 15%, up to 5 items.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236423
+    m_Localized: Unlocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236424
+    m_Localized: station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236425
+    m_Localized: terraforming
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236426
+    m_Localized: recipe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236427
+    m_Localized: Finish (or cancel) the running research first.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236428
+    m_Localized: Research the prerequisites first.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236429
+    m_Localized: Place a Satellite Station first.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236430
+    m_Localized: Missing materials.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236431
+    m_Localized: Construction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236432
+    m_Localized: Electronics & Energy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236433
+    m_Localized: Mining
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236434
+    m_Localized: Terraforming
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236435
+    m_Localized: Biology
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236436
+    m_Localized: Research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236437
+    m_Localized: 'Research: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236438
+    m_Localized: Open in Research Tree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236439
+    m_Localized: 'This opens with research: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268734222336
+    m_Localized: Stage {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416640
+    m_Localized: Upgrade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416641
+    m_Localized: Effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416642
+    m_Localized: 'Current total: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416643
+    m_Localized: "\u2014"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416644
+    m_Localized: +{0} per ore collected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416645
+    m_Localized: Producer machines {0}% faster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416646
+    m_Localized: Research {0}% faster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416647
+    m_Localized: New food, water and tanks last {0}% longer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416648
+    m_Localized: Terraforming machines {0}% stronger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416649
+    m_Localized: '{0}% less oxygen used outside'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416650
+    m_Localized: Running and jumping cost {0}% less stamina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416651
+    m_Localized: Hunger grows {0}% slower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416652
+    m_Localized: Thirst grows {0}% slower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416653
+    m_Localized: Survival
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392000
+    m_Localized: Flashlight on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392001
+    m_Localized: Flashlight off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392002
+    m_Localized: Seed Pot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392003
+    m_Localized: A planter with Martian soil. Raises the plant cover, spreads grass
+      around it and grows a grass seed pack every few minutes (take it with E).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392004
+    m_Localized: Seed Spreader
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392005
+    m_Localized: 'Spreads grass seeds on the wind: it grows the widest grass cover
+      around itself. Right-click > Place.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392006
+    m_Localized: Flower Field
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392007
+    m_Localized: 'A flower field: raises the plant cover fast, spreads grass and
+      flowers around it and grows flower seeds every few minutes (take them with
+      E).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392008
+    m_Localized: Orbital Mirror Uplink
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392009
+    m_Localized: Steers the mirror array in orbit; heats the whole planet fast. Right-click
+      > Place.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946816
+    m_Localized: Tree Sapling
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946817
+    m_Localized: A young tree bred for Mars. Plant it with right-click > Place. It
+      grows once the planet's heat and water pass 10; grown, it makes oxygen and
+      plants and spreads grass.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946818
+    m_Localized: 'Grown tree: +{0} plants and +{1} oxygen per second. Spreading grass
+      around it.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946819
+    m_Localized: 'Sapling growing: {0}%'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946820
+    m_Localized: 'The sapling can''t grow ({0}%): heat {1}/{2}, water {3}/{4}. Build
+      heaters and ice melters.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946821
+    m_Localized: 'Plant cover: {0} grass tufts, {1} flowers, {2} trees'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946822
+    m_Localized: 'Sets a planet value: /planet plants 300 (oxygen, heat, pressure,
+      biomass, water, plants)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204473286656
+    m_Localized: Fauna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480960
+    m_Localized: Insect Larvae
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480961
+    m_Localized: Live larvae in a jar of soil. Material for the bee hive, butterfly
+      garden and silkworm farm.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480962
+    m_Localized: Honey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480963
+    m_Localized: Honey from Martian bees. Restores hunger and never spoils.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480964
+    m_Localized: Silk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480965
+    m_Localized: Light, strong fibre reeled from silkworm cocoons. Material for advanced
+      research.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480966
+    m_Localized: Larva Incubator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480967
+    m_Localized: Heated glass case. Place it; it makes insect larvae every few minutes
+      (E to collect).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480968
+    m_Localized: Bee Hive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480969
+    m_Localized: A hive of Martian bees. Needs flowers (plants 40). Makes honey and
+      pollination makes plant machines 15% stronger.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480970
+    m_Localized: Butterfly Garden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480971
+    m_Localized: Netted flower garden. Needs plants 60 and oxygen 30. Adds oxygen,
+      spreads flowers and makes larvae; butterflies fly out to the meadows.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480972
+    m_Localized: Silkworm Farm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480973
+    m_Localized: Racks of mulberry leaves. Needs plants 100 and heat 10. Raises biomass
+      and makes silk (E to collect).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480974
+    m_Localized: '{0} is working: +{1} biomass per second, plant machines {2}% stronger
+      (pollination).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480975
+    m_Localized: '{0} is working: +{1} biomass per second.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480976
+    m_Localized: '{0} is waiting, the insects can''t live yet: {1}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480977
+    m_Localized: 'Insects: {0} working colonies, {1} flying insects'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099072
+    m_Localized: 'Creative mode on/off: everything unlocked, free and instant crafting
+      and research'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099073
+    m_Localized: "Sets the game speed: /speed 5 (0.1\u201350); /speed alone resets
+      it"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099074
+    m_Localized: 'Creative mode on: everything unlocked and maxed; crafting and research
+      are free and instant.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099075
+    m_Localized: 'Creative mode off: crafting needs materials and time again (unlocks
+      stay).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099076
+    m_Localized: "Game speed: \xD7{0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099077
+    m_Localized: 'Usage: /speed 5 (0.1 to 50, /speed alone resets)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194624
+    m_Localized: '{0}: not running right now.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194625
+    m_Localized: Weather {0}, time {1:00}:{2:00}, rain chance {3}%. All planet values
+      are in the shuttle's Terraforming Control Centre.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194626
+    m_Localized: rainy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194627
+    m_Localized: cloudy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194628
+    m_Localized: clear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194629
+    m_Localized: Terraforming Control Centre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194630
+    m_Localized: "Sets the time of day: /time 18 (0\u201324); /time alone shows it"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194631
+    m_Localized: 'Sets how many minutes a day lasts: /daylength 10'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194632
+    m_Localized: 'Sets the weather: /weather rain, clear or auto'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194633
+    m_Localized: Time {0:00}:{1:00} (a day lasts {2} min)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194634
+    m_Localized: 'Weather: {0}  (rain {1}%, clouds {2}%, rain chance {3}%)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194635
+    m_Localized: It is raining on Mars! The terraforming is working.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131515125030912
+    m_Localized: Lists the quest regions; /region 3 50 makes region 3 50% green,
+      /region all 100 all of them
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131515129225216
+    m_Localized: 'Regions:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456320
+    m_Localized: Controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456321
+    m_Localized: Keys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456322
+    m_Localized: Mouse Sensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456323
+    m_Localized: Invert Mouse (Vertical)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456324
+    m_Localized: Quest Panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456325
+    m_Localized: Region Light Pillars
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456326
+    m_Localized: Key Tutorial (new game)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456327
+    m_Localized: Forward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650624
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650625
+    m_Localized: Left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650626
+    m_Localized: Right
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650627
+    m_Localized: Run
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650628
+    m_Localized: Jump
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650629
+    m_Localized: Interact (collect, open)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650630
+    m_Localized: Inventory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650631
+    m_Localized: Technology Guide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650632
+    m_Localized: Research Tree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650633
+    m_Localized: Region Map
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650634
+    m_Localized: Quest Panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650635
+    m_Localized: Chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650636
+    m_Localized: Camera (1st / 3rd person)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650637
+    m_Localized: "Press a key\u2026 (Esc: cancel)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650638
+    m_Localized: Reset to Default
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650639
+    m_Localized: "Mouse: look \xB7 Esc: menu (fixed). Red keys are used twice."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650640
+    m_Localized: Deposit All
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650641
+    m_Localized: The container is full; some items stayed with you.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009728
+    m_Localized: Quests & Achievements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009729
+    m_Localized: 'The coal generator is out of coal: open it with E and put coal
+      in.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009730
+    m_Localized: 'The coal generator is running: machines within {0} m work {1}%
+      faster.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009731
+    m_Localized: 'The solar panel is making power: machines within {0} m work {1}%
+      faster.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009732
+    m_Localized: 'The solar panel is idle: the sun has set.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009733
+    m_Localized: '{0} is waiting: the insects can''t breathe. Move it into an oxygen
+      generator''s blue area.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009734
+    m_Localized: 'Living things need oxygen: place this inside an oxygen generator''s
+      blue area.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009735
+    m_Localized: 'Your oxygen is running low: go back to the shuttle''s or an oxygen
+      generator''s blue area.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009736
+    m_Localized: Oxygen almost gone! Get to an oxygen area now or use an oxygen tank.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009737
+    m_Localized: 'You''re thirsty: drink a water pouch.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009738
+    m_Localized: You're about to pass out from thirst! Drink a water pouch.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009739
+    m_Localized: 'You''re hungry: eat a food ration.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009740
+    m_Localized: You're about to pass out from hunger! Eat something.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009741
+    m_Localized: YOU PASSED OUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009742
+    m_Localized: You ran out of oxygen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009743
+    m_Localized: You passed out from thirst.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009744
+    m_Localized: You passed out from hunger.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009745
+    m_Localized: "Everything you carried is lost. You wake up at the landing site\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009746
+    m_Localized: You're back. The items you carried are lost.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177856
+    m_Localized: "Take\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177857
+    m_Localized: "Put\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177858
+    m_Localized: "Split\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177859
+    m_Localized: Take
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177860
+    m_Localized: Put
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177861
+    m_Localized: Split
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177862
+    m_Localized: All
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6933827233505280
+    m_Localized: FPS Counter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6956993620205568
+    m_Localized: 'Trees can''t grow outside an oxygen area yet: the planet''s oxygen
+      must be at least {0}. For now, plant the sapling inside an oxygen generator''s
+      blue area.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6956993620205569
+    m_Localized: 'The sapling can''t grow ({0}%): it is outside an oxygen area and
+      the planet''s oxygen is {1}/{2}. Raise the oxygen or plant it inside an oxygen
+      generator''s area.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951104
+    m_Localized: Multiplayer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951105
+    m_Localized: MULTIPLAYER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951106
+    m_Localized: Your name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951107
+    m_Localized: Join a friend's game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951108
+    m_Localized: Invite code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951109
+    m_Localized: Join
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951110
+    m_Localized: Open your own world to friends (up to 4 players)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951111
+    m_Localized: New World
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951112
+    m_Localized: Open Saved World
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951113
+    m_Localized: 'You can also open your world from inside the game: Esc > Invite
+      Friends. The host saves the game; the session ends when the host leaves.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951114
+    m_Localized: Type the invite code your friend gave you first.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951115
+    m_Localized: Your name must be 2-16 characters (letters, digits, spaces, _ or
+      -).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951116
+    m_Localized: Connecting to your friend's world...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951117
+    m_Localized: Opening your world to friends...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951118
+    m_Localized: Opening...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951119
+    m_Localized: 'Your world is open! Invite code: {0} (copied). Friends join with
+      Main Menu > Multiplayer > Join.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951120
+    m_Localized: You joined the game! ({0}/{1} players)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951121
+    m_Localized: No open game was found with this code. Check the code.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951122
+    m_Localized: This game is full (up to 4 players).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951123
+    m_Localized: Couldn't reach the online services. Check your internet connection.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951124
+    m_Localized: 'Couldn''t connect: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951125
+    m_Localized: Lost the connection to the host. Returning to the main menu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951126
+    m_Localized: The online session closed; you keep playing alone in your world.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951127
+    m_Localized: '{0} joined the game.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951128
+    m_Localized: '{0} left the game.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951129
+    m_Localized: Invite Friends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951130
+    m_Localized: "Code: {0} \xB7 Copy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951131
+    m_Localized: 'Invite code copied: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951132
+    m_Localized: "\u25CF Online \xB7 Code {0} \xB7 {1}/{2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951133
+    m_Localized: "\u25CF Online \xB7 {0}/{1} players"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951134
+    m_Localized: Only the world's host can save the game.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951135
+    m_Localized: Online, only the host can change the game speed.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7007709378371584
+    m_Localized: Menu
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

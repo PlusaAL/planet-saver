@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08a6638a94d14c1d983ae613bda2fe7, type: 3}
+  m_Name: Item_solar_panel
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: solar_panel
+  nameKey: item.solar_panel
+  descriptionKey: desc.solar_panel
+  icon: {fileID: 21300000, guid: df71b5f0535654eacb534b7f954105bb, type: 3}
+  category: 9
+  maxStack: 5
+  useEffect: 0
+  shelfLifeMinutes: 0
+  worldPrefab: {fileID: 6858816664797057628, guid: 8128a0db36c88478bbe0b66501b99553, type: 3}
+  placePrefab: {fileID: 8406755222571336547, guid: aae9d2a6849f4476ba3ab01d08e2f8a0, type: 3}

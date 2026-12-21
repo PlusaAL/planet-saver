@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08a6638a94d14c1d983ae613bda2fe7, type: 3}
+  m_Name: Item_lab_detector
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: lab_detector
+  nameKey: item.lab_detector
+  descriptionKey: desc.lab_detector
+  icon: {fileID: 21300000, guid: 85ffae7a4ce6c49c18d90d0449227678, type: 3}
+  category: 6
+  maxStack: 1
+  useEffect: 0
+  shelfLifeMinutes: 0
+  worldPrefab: {fileID: 7007068329722244320, guid: 30b188e3bbd44444a885ee8c9d638e8f, type: 3}
+  placePrefab: {fileID: 5606035349348194484, guid: d33e0ff6aa2604f809f82b4b3661ec99, type: 3}

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66b455a5c9aac48be84b1fd975c34248, type: 3}
+  m_Name: Recipe_StorageLocker
+  m_EditorClassIdentifier: Assembly-CSharp::Recipe
+  id: storage_locker
+  displayName: "Depolama Dolab\u0131"
+  nameKey: 
+  description: "9 b\xF6lmeli metal dolap. Envanterde sa\u011F t\u0131k > Yerle\u015Ftir
+    ile \xF6n\xFCne kurulur, E ile a\xE7\u0131l\u0131r."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 2
+  ingredients:
+  - item: {fileID: 11400000, guid: d22263778898f4f5496d6981c13692fa, type: 2}
+    amount: 4
+  - item: {fileID: 11400000, guid: 855e5632a22f64d60bfdd58dc1ae7053, type: 2}
+    amount: 2
+  station: {fileID: 11400000, guid: 495eefc8f882d4ea29ec2c3e0adbf81e, type: 2}
+  startsUnlocked: 1
+  hideNameWhenLocked: 0
+  requirements: []
+  lockedHint: 
+  category: 2
+  outputItem: {fileID: 11400000, guid: 913cec75e8c384c1991b2f6ab6972124, type: 2}
+  outputAmount: 1

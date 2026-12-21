@@ -1,0 +1,2092 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: UI
+  m_TableCollectionNameGuidString: 1bb439f3587514b36879c48d0ef2b707
+  m_Entries:
+  - m_Id: 3891257344
+    m_Key: menu.new_game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3899645952
+    m_Key: menu.continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840256
+    m_Key: menu.settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840257
+    m_Key: menu.quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840258
+    m_Key: menu.no_save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840259
+    m_Key: settings.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840260
+    m_Key: settings.hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840261
+    m_Key: tab.audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840262
+    m_Key: tab.display
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840263
+    m_Key: tab.graphics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840264
+    m_Key: tab.language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840265
+    m_Key: audio.master
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840266
+    m_Key: audio.music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840267
+    m_Key: audio.sfx
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840268
+    m_Key: display.resolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840269
+    m_Key: display.mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840270
+    m_Key: display.fullscreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840271
+    m_Key: display.windowed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840272
+    m_Key: display.vsync
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840273
+    m_Key: display.fps_limit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840274
+    m_Key: graphics.preset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840275
+    m_Key: graphics.textures
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840276
+    m_Key: graphics.view_distance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840277
+    m_Key: graphics.shadows
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840278
+    m_Key: graphics.aa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840279
+    m_Key: graphics.render_scale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840280
+    m_Key: graphics.post
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840281
+    m_Key: level.low
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840282
+    m_Key: level.medium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840283
+    m_Key: level.high
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840284
+    m_Key: level.ultra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840285
+    m_Key: level.custom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840286
+    m_Key: distance.near
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840287
+    m_Key: distance.medium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840288
+    m_Key: distance.far
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840289
+    m_Key: distance.very_far
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840290
+    m_Key: common.on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840291
+    m_Key: common.off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840292
+    m_Key: common.unlimited
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840293
+    m_Key: common.back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840294
+    m_Key: language.label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840295
+    m_Key: quit.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840296
+    m_Key: quit.message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840297
+    m_Key: quit.yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840298
+    m_Key: quit.no
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840299
+    m_Key: loading
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065216860160
+    m_Key: compass.n
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065225248768
+    m_Key: compass.e
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065225248769
+    m_Key: compass.s
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065225248770
+    m_Key: compass.w
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361362755584
+    m_Key: inventory.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361366949888
+    m_Key: inventory.character
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361366949889
+    m_Key: inventory.rotate_hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361366949890
+    m_Key: inventory.close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649790468096
+    m_Key: name.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662400
+    m_Key: name.message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662401
+    m_Key: name.placeholder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662402
+    m_Key: name.invalid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662403
+    m_Key: name.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662404
+    m_Key: chat.placeholder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662405
+    m_Key: chat.joined
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662406
+    m_Key: chat.unknown_command
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662407
+    m_Key: chat.no_permission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662408
+    m_Key: chat.help_header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662409
+    m_Key: chat.noclip_on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662410
+    m_Key: chat.noclip_off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662411
+    m_Key: cmd.help
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662412
+    m_Key: cmd.noclip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662413
+    m_Key: cmd.items
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662414
+    m_Key: items.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662415
+    m_Key: items.hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662416
+    m_Key: category.ore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662417
+    m_Key: category.chest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662418
+    m_Key: resource.stone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662419
+    m_Key: resource.ice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662420
+    m_Key: resource.copper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662421
+    m_Key: resource.crystal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662422
+    m_Key: resource.chest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415486267392
+    m_Key: interact.collect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461696
+    m_Key: interact.open
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461697
+    m_Key: interact.pickup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461698
+    m_Key: inventory.full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461699
+    m_Key: inventory.drop_hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461700
+    m_Key: chest.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461701
+    m_Key: chest.take_all
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461702
+    m_Key: cmd.rev
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461703
+    m_Key: cmd.oreres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461704
+    m_Key: cmd.chestpointres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461705
+    m_Key: cmd.chestres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461706
+    m_Key: chat.rev
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461707
+    m_Key: chat.oreres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461708
+    m_Key: chat.chestpointres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461709
+    m_Key: chat.chestres
+    m_Metadata:
+      m_Items: []
+  - m_Id: 678941646905344
+    m_Key: storage.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 678941646905345
+    m_Key: storage.shuttle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084430692352
+    m_Key: resource.coal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886656
+    m_Key: resource.geode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886657
+    m_Key: item.oxygen_tank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886658
+    m_Key: item.food
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886659
+    m_Key: item.water
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886660
+    m_Key: item.circuit_board
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382784
+    m_Key: item.spoiled_short
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382785
+    m_Key: itemcat.resource
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382786
+    m_Key: itemcat.food
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382787
+    m_Key: itemcat.water
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382788
+    m_Key: itemcat.equipment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382789
+    m_Key: itemcat.misc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382790
+    m_Key: tooltip.expires
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577088
+    m_Key: tooltip.spoiled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577089
+    m_Key: tooltip.hint_use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577090
+    m_Key: tooltip.hint_drop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577091
+    m_Key: menu.use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577092
+    m_Key: menu.drop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577093
+    m_Key: toast.cannot_use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577094
+    m_Key: toast.used
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577095
+    m_Key: toast.spoiled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577096
+    m_Key: desc.stone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577097
+    m_Key: desc.ice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577098
+    m_Key: desc.copper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577099
+    m_Key: desc.crystal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577100
+    m_Key: desc.coal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577101
+    m_Key: desc.geode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577102
+    m_Key: desc.oxygen_tank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577103
+    m_Key: desc.food
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577104
+    m_Key: desc.water
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577105
+    m_Key: desc.circuit_board
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902562754560
+    m_Key: guide.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948864
+    m_Key: guide.tab.crafting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948865
+    m_Key: guide.tab.stations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948866
+    m_Key: guide.tab.terraforming
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948867
+    m_Key: guide.close_hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948868
+    m_Key: guide.tech_level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948869
+    m_Key: guide.sub.basic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948870
+    m_Key: guide.sub.tools
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948871
+    m_Key: guide.sub.stations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948872
+    m_Key: guide.sub.structures
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948873
+    m_Key: guide.sub.energy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948874
+    m_Key: guide.sub.advanced
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948875
+    m_Key: guide.st.basic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948876
+    m_Key: guide.st.advanced
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948877
+    m_Key: guide.st.biolab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948878
+    m_Key: guide.st.techlab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948879
+    m_Key: guide.st.special
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948880
+    m_Key: guide.tf.oxygen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948881
+    m_Key: guide.tf.heat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948882
+    m_Key: guide.tf.pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948883
+    m_Key: guide.tf.biology
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948884
+    m_Key: guide.tf.water
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948885
+    m_Key: guide.tf.vegetation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948886
+    m_Key: guide.tf.advanced
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948887
+    m_Key: guide.no_entries
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948888
+    m_Key: guide.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948889
+    m_Key: guide.effect_line
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948890
+    m_Key: guide.current_value
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948891
+    m_Key: guide.not_measured
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948892
+    m_Key: guide.ingredients
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948893
+    m_Key: guide.build_cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948894
+    m_Key: guide.no_ingredients
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948895
+    m_Key: guide.you_have
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948896
+    m_Key: guide.have_all
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948897
+    m_Key: guide.missing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948898
+    m_Key: guide.output
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948899
+    m_Key: guide.station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948900
+    m_Key: guide.no_station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948901
+    m_Key: guide.station_short
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948902
+    m_Key: guide.no_station_short
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948903
+    m_Key: guide.unlocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948904
+    m_Key: guide.unlocks_none
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948905
+    m_Key: guide.unlock_conditions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948906
+    m_Key: guide.starts_unlocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948907
+    m_Key: guide.req.progress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948908
+    m_Key: guide.req.tech_level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948909
+    m_Key: guide.req.entry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948910
+    m_Key: guide.req.planet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948911
+    m_Key: guide.hidden_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948912
+    m_Key: guide.status.locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948913
+    m_Key: guide.status.unlocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948914
+    m_Key: guide.status.researchable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948915
+    m_Key: guide.status.craftable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948916
+    m_Key: guide.status.active
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948917
+    m_Key: guide.stat.oxygen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948918
+    m_Key: guide.stat.heat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948919
+    m_Key: guide.stat.pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948920
+    m_Key: guide.stat.biomass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948921
+    m_Key: guide.stat.water
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948922
+    m_Key: guide.stat.plants
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948923
+    m_Key: guide.stat.terraformindex
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948924
+    m_Key: cmd.techlevel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948925
+    m_Key: cmd.unlockall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948926
+    m_Key: chat.techlevel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948927
+    m_Key: chat.unlockall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050240
+    m_Key: resource.turquoise
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050241
+    m_Key: resource.gold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050242
+    m_Key: resource.olivine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050243
+    m_Key: resource.meteorite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050244
+    m_Key: desc.turquoise
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050245
+    m_Key: desc.gold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050246
+    m_Key: desc.olivine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244544
+    m_Key: desc.meteorite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244545
+    m_Key: item.seed_grass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244546
+    m_Key: item.seed_flower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244547
+    m_Key: desc.seed_grass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244548
+    m_Key: desc.seed_flower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244549
+    m_Key: itemcat.seed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2863106194661376
+    m_Key: interact.teleport
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2863106203049984
+    m_Key: teleport.inside
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2863106203049985
+    m_Key: teleport.outside
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225728
+    m_Key: storage.locker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225729
+    m_Key: item.storage_locker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225730
+    m_Key: desc.storage_locker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225731
+    m_Key: itemcat.furniture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225732
+    m_Key: menu.place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225733
+    m_Key: toast.placed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225734
+    m_Key: toast.no_room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320934350848
+    m_Key: item.flashlight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545152
+    m_Key: desc.flashlight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545153
+    m_Key: item.advanced_drill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545154
+    m_Key: desc.advanced_drill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545155
+    m_Key: item.floor_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545156
+    m_Key: desc.floor_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545157
+    m_Key: item.wall_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545158
+    m_Key: desc.wall_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545159
+    m_Key: item.coal_generator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545160
+    m_Key: desc.coal_generator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545161
+    m_Key: item.solar_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545162
+    m_Key: desc.solar_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545163
+    m_Key: item.battery_pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545164
+    m_Key: desc.battery_pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545165
+    m_Key: itemcat.tool
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545166
+    m_Key: itemcat.part
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545167
+    m_Key: guide.craft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545168
+    m_Key: guide.build
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545169
+    m_Key: guide.built
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545170
+    m_Key: guide.crafted
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545171
+    m_Key: guide.station_built
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545172
+    m_Key: guide.cant.locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545173
+    m_Key: guide.cant.station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545174
+    m_Key: guide.cant.materials
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545175
+    m_Key: guide.cant.space
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545176
+    m_Key: guide.cant.no_output
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739456
+    m_Key: pause.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739457
+    m_Key: pause.resume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739458
+    m_Key: pause.save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739459
+    m_Key: pause.load
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739460
+    m_Key: pause.main_menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739461
+    m_Key: pause.quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739462
+    m_Key: pause.leave_warning
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739463
+    m_Key: common.yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739464
+    m_Key: common.no
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739465
+    m_Key: common.cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739466
+    m_Key: common.delete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739467
+    m_Key: save.title_save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739468
+    m_Key: save.title_load
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739469
+    m_Key: save.slot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739470
+    m_Key: save.empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739471
+    m_Key: save.empty_hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739472
+    m_Key: save.details
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739473
+    m_Key: save.where_inside
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739474
+    m_Key: save.where_outside
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739475
+    m_Key: save.name_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739476
+    m_Key: save.name_placeholder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739477
+    m_Key: save.overwrite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739478
+    m_Key: save.confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739479
+    m_Key: save.saved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739480
+    m_Key: save.failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739481
+    m_Key: save.no_saves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739482
+    m_Key: save.delete_confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739483
+    m_Key: save.default_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739484
+    m_Key: save.hours
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739485
+    m_Key: save.minutes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739486
+    m_Key: guide.req.built
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739487
+    m_Key: save.loaded
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825124773888
+    m_Key: itemcat.machine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968192
+    m_Key: interact.inspect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968193
+    m_Key: interact.use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968194
+    m_Key: item.oxygen_generator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968195
+    m_Key: desc.oxygen_generator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968196
+    m_Key: item.heater
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968197
+    m_Key: desc.heater
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968198
+    m_Key: item.gas_releaser
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968199
+    m_Key: desc.gas_releaser
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968200
+    m_Key: item.microbe_unit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968201
+    m_Key: desc.microbe_unit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968202
+    m_Key: item.ice_melter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968203
+    m_Key: desc.ice_melter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968204
+    m_Key: item.planetary_drill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968205
+    m_Key: desc.planetary_drill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968206
+    m_Key: item.weather_station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968207
+    m_Key: desc.weather_station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968208
+    m_Key: item.satcom_station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968209
+    m_Key: desc.satcom_station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968210
+    m_Key: item.ceiling_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968211
+    m_Key: desc.ceiling_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968212
+    m_Key: machine.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968213
+    m_Key: machine.uplink
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968214
+    m_Key: machine.weather_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968215
+    m_Key: guide.research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968216
+    m_Key: guide.researched
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968217
+    m_Key: guide.machine_crafted
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968218
+    m_Key: guide.cant.uplink
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862656
+    m_Key: item.lab_wall_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862657
+    m_Key: desc.lab_wall_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862658
+    m_Key: item.lab_floor_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862659
+    m_Key: desc.lab_floor_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862660
+    m_Key: item.lab_ceiling_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862661
+    m_Key: desc.lab_ceiling_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862662
+    m_Key: item.lab_workbench
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862663
+    m_Key: desc.lab_workbench
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862664
+    m_Key: item.lab_server
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862665
+    m_Key: desc.lab_server
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862666
+    m_Key: item.lab_detector
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862667
+    m_Key: desc.lab_detector
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862668
+    m_Key: item.lab_sterilizer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862669
+    m_Key: desc.lab_sterilizer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862670
+    m_Key: item.lab_cryo_tank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862671
+    m_Key: desc.lab_cryo_tank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042112
+    m_Key: research.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042113
+    m_Key: research.close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042114
+    m_Key: research.speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042115
+    m_Key: research.current
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042116
+    m_Key: research.none
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042117
+    m_Key: research.time_left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042118
+    m_Key: research.status.done
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042119
+    m_Key: research.status.running
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042120
+    m_Key: research.status.available
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042121
+    m_Key: research.status.locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042122
+    m_Key: research.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042123
+    m_Key: research.cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042124
+    m_Key: research.cancelled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042125
+    m_Key: research.done
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042126
+    m_Key: research.started
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042127
+    m_Key: research.completed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042128
+    m_Key: research.prereqs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236416
+    m_Key: research.prereqs_none
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236417
+    m_Key: research.uplink
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236418
+    m_Key: research.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236419
+    m_Key: research.cost_none
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236420
+    m_Key: research.time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236421
+    m_Key: research.duration_fast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236422
+    m_Key: research.lab_bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236423
+    m_Key: research.unlocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236424
+    m_Key: research.kind.station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236425
+    m_Key: research.kind.tech
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236426
+    m_Key: research.kind.recipe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236427
+    m_Key: research.cant.busy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236428
+    m_Key: research.cant.locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236429
+    m_Key: research.cant.uplink
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236430
+    m_Key: research.cant.materials
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236431
+    m_Key: research.branch.construction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236432
+    m_Key: research.branch.energy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236433
+    m_Key: research.branch.mining
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236434
+    m_Key: research.branch.terraforming
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236435
+    m_Key: research.branch.biology
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236436
+    m_Key: research.hud
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236437
+    m_Key: guide.req.research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236438
+    m_Key: guide.open_research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236439
+    m_Key: guide.needs_research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268734222336
+    m_Key: research.stage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416640
+    m_Key: research.upgrade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416641
+    m_Key: research.effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416642
+    m_Key: research.effect_total
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416643
+    m_Key: research.effect.none
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416644
+    m_Key: research.effect.harvestyield
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416645
+    m_Key: research.effect.machinespeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416646
+    m_Key: research.effect.researchspeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416647
+    m_Key: research.effect.shelflife
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416648
+    m_Key: research.effect.terraformpower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416649
+    m_Key: research.effect.oxygendrain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416650
+    m_Key: research.effect.staminacost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416651
+    m_Key: research.effect.hungerrate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416652
+    m_Key: research.effect.thirstrate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416653
+    m_Key: research.branch.survival
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392000
+    m_Key: toast.light_on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392001
+    m_Key: toast.light_off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392002
+    m_Key: item.seed_pot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392003
+    m_Key: desc.seed_pot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392004
+    m_Key: item.seed_spreader
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392005
+    m_Key: desc.seed_spreader
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392006
+    m_Key: item.flower_field
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392007
+    m_Key: desc.flower_field
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392008
+    m_Key: item.orbital_mirror
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392009
+    m_Key: desc.orbital_mirror
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946816
+    m_Key: item.tree_sapling
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946817
+    m_Key: desc.tree_sapling
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946818
+    m_Key: tree.status.grown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946819
+    m_Key: tree.status.growing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946820
+    m_Key: tree.status.waiting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946821
+    m_Key: machine.vegetation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946822
+    m_Key: cmd.planet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204473286656
+    m_Key: research.branch.fauna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480960
+    m_Key: item.insect_larva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480961
+    m_Key: desc.insect_larva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480962
+    m_Key: item.honey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480963
+    m_Key: desc.honey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480964
+    m_Key: item.silk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480965
+    m_Key: desc.silk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480966
+    m_Key: item.larva_incubator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480967
+    m_Key: desc.larva_incubator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480968
+    m_Key: item.bee_hive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480969
+    m_Key: desc.bee_hive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480970
+    m_Key: item.butterfly_garden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480971
+    m_Key: desc.butterfly_garden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480972
+    m_Key: item.silkworm_farm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480973
+    m_Key: desc.silkworm_farm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480974
+    m_Key: insect.status.pollinating
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480975
+    m_Key: insect.status.working
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480976
+    m_Key: insect.status.waiting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480977
+    m_Key: machine.insects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099072
+    m_Key: cmd.god
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099073
+    m_Key: cmd.speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099074
+    m_Key: chat.god_on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099075
+    m_Key: chat.god_off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099076
+    m_Key: chat.speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099077
+    m_Key: chat.speed_usage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194624
+    m_Key: machine.status_idle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194625
+    m_Key: machine.weather_local
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194626
+    m_Key: weather.rain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194627
+    m_Key: weather.cloudy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194628
+    m_Key: weather.clear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194629
+    m_Key: console.terraform
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194630
+    m_Key: cmd.time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194631
+    m_Key: cmd.daylength
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194632
+    m_Key: cmd.weather
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194633
+    m_Key: chat.time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194634
+    m_Key: chat.weather
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194635
+    m_Key: weather.first_rain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131515125030912
+    m_Key: cmd.region
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131515129225216
+    m_Key: chat.region
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456320
+    m_Key: tab.controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456321
+    m_Key: tab.keys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456322
+    m_Key: controls.sensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456323
+    m_Key: controls.invert_y
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456324
+    m_Key: controls.quest_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456325
+    m_Key: controls.beacons
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456326
+    m_Key: controls.tutorial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456327
+    m_Key: keys.move_up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650624
+    m_Key: keys.move_down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650625
+    m_Key: keys.move_left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650626
+    m_Key: keys.move_right
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650627
+    m_Key: keys.sprint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650628
+    m_Key: keys.jump
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650629
+    m_Key: keys.interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650630
+    m_Key: keys.inventory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650631
+    m_Key: keys.guide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650632
+    m_Key: keys.research
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650633
+    m_Key: keys.map
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650634
+    m_Key: keys.quest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650635
+    m_Key: keys.chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650636
+    m_Key: keys.view
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650637
+    m_Key: keys.press
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650638
+    m_Key: keys.reset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650639
+    m_Key: keys.fixed_note
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650640
+    m_Key: chest.deposit_all
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650641
+    m_Key: container.full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009728
+    m_Key: keys.journal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009729
+    m_Key: energy.no_coal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009730
+    m_Key: energy.coal_on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009731
+    m_Key: energy.solar_on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009732
+    m_Key: energy.solar_off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009733
+    m_Key: insect.status.no_air
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009734
+    m_Key: toast.needs_oxygen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009735
+    m_Key: vitals.oxygen_low
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009736
+    m_Key: vitals.oxygen_critical
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009737
+    m_Key: vitals.thirst_low
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009738
+    m_Key: vitals.thirst_critical
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009739
+    m_Key: vitals.hunger_low
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009740
+    m_Key: vitals.hunger_critical
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009741
+    m_Key: death.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009742
+    m_Key: death.oxygen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009743
+    m_Key: death.thirst
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009744
+    m_Key: death.hunger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009745
+    m_Key: death.lost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009746
+    m_Key: death.respawned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177856
+    m_Key: menu.take_amount
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177857
+    m_Key: menu.put_amount
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177858
+    m_Key: menu.split
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177859
+    m_Key: qty.take
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177860
+    m_Key: qty.put
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177861
+    m_Key: qty.split
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177862
+    m_Key: qty.all
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6933827233505280
+    m_Key: controls.show_fps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6956993620205568
+    m_Key: toast.tree_needs_oxygen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6956993620205569
+    m_Key: tree.status.no_oxygen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951104
+    m_Key: menu.multiplayer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951105
+    m_Key: mp.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951106
+    m_Key: mp.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951107
+    m_Key: mp.join_header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951108
+    m_Key: mp.code_placeholder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951109
+    m_Key: mp.join
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951110
+    m_Key: mp.host_header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951111
+    m_Key: mp.host_new
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951112
+    m_Key: mp.host_load
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951113
+    m_Key: mp.hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951114
+    m_Key: mp.need_code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951115
+    m_Key: mp.bad_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951116
+    m_Key: mp.connecting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951117
+    m_Key: mp.hosting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951118
+    m_Key: mp.hosting_short
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951119
+    m_Key: mp.host_ok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951120
+    m_Key: mp.join_ok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951121
+    m_Key: mp.err_not_found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951122
+    m_Key: mp.err_full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951123
+    m_Key: mp.err_network
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951124
+    m_Key: mp.err_generic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951125
+    m_Key: mp.lost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951126
+    m_Key: mp.closed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951127
+    m_Key: mp.player_joined
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951128
+    m_Key: mp.player_left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951129
+    m_Key: mp.invite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951130
+    m_Key: mp.invite_code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951131
+    m_Key: mp.copied
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951132
+    m_Key: mp.hud_host
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951133
+    m_Key: mp.hud_guest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951134
+    m_Key: mp.guest_no_save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951135
+    m_Key: mp.guest_no_speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7007709378371584
+    m_Key: mp.menu_title
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5373900057388515652
+  references:
+    version: 2
+    RefIds:
+    - rid: 5373900057388515652
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1796049581042

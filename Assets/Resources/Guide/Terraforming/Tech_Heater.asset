@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f200ea7455734c15a6ecdb52ce3a249, type: 3}
+  m_Name: Tech_Heater
+  m_EditorClassIdentifier: Assembly-CSharp::TerraformingTech
+  id: heater
+  displayName: "Is\u0131t\u0131c\u0131"
+  nameKey: 
+  description: "K\xF6m\xFCr yakarak \xE7evresini \u0131s\u0131tan basit \u0131s\u0131t\u0131c\u0131."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 0
+  ingredients:
+  - item: {fileID: 11400000, guid: ce4385402c8a54908a44f779396f2285, type: 2}
+    amount: 9
+  - item: {fileID: 11400000, guid: d22263778898f4f5496d6981c13692fa, type: 2}
+    amount: 6
+  station: {fileID: 11400000, guid: 495eefc8f882d4ea29ec2c3e0adbf81e, type: 2}
+  startsUnlocked: 1
+  hideNameWhenLocked: 0
+  requirements: []
+  lockedHint: 
+  category: 1
+  planetEffect: "Y\xFCzey s\u0131cakl\u0131\u011F\u0131n\u0131 yava\u015F yava\u015F
+    y\xFCkseltir."
+  planetEffectKey: 
+  effectStat: 1
+  effectPerSecond: 0.3
+  startsResearched: 0
+  machineItem: {fileID: 11400000, guid: 9fa0ce3ef834b442daeacf4ff9a12978, type: 2}

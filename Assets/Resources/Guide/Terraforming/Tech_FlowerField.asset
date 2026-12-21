@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f200ea7455734c15a6ecdb52ce3a249, type: 3}
+  m_Name: Tech_FlowerField
+  m_EditorClassIdentifier: Assembly-CSharp::TerraformingTech
+  id: flower_field
+  displayName: "\xC7i\xE7ek Tarlas\u0131"
+  nameKey: 
+  description: "\xC7i\xE7ek tohumlar\u0131n\u0131 sulanm\u0131\u015F topra\u011Fa
+    eken tarla. \xC7evresine \xE7im ve \xE7i\xE7ek yayar, \xE7i\xE7ek tohumu \xFCretir
+    (E ile al)."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 2
+  ingredients:
+  - item: {fileID: 11400000, guid: a5b7e73291d48498aab4f32badeaf580, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: a3ff31e8222444d70b73d795013d172d, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: 0f1d1364a8b7f4c209af64d3bf71bc50, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: 1372dab59f9444f9cbd2a9be3b6ea37a, type: 2}
+    amount: 2
+  station: {fileID: 11400000, guid: d6d9b2c2529d248e791b2a49e01ae4b0, type: 2}
+  startsUnlocked: 0
+  hideNameWhenLocked: 0
+  requirements:
+  - kind: 1
+    techLevel: 1
+    entry: {fileID: 11400000, guid: 02ca733d249a242ca81431655562ea8c, type: 2}
+    stat: 0
+    minValue: 0
+  - kind: 2
+    techLevel: 1
+    entry: {fileID: 0}
+    stat: 5
+    minValue: 50
+  lockedHint: "\xD6nce \xE7im ile ilk bitki \xF6rt\xFCs\xFCn\xFC olu\u015Ftur."
+  category: 5
+  planetEffect: "Bitki \xF6rt\xFCs\xFCn\xFC \xE7e\u015Fitlendirir ve oksijen \xFCretimine
+    katk\u0131 sa\u011Flar."
+  planetEffectKey: 
+  effectStat: 5
+  effectPerSecond: 0.4
+  startsResearched: 0
+  machineItem: {fileID: 11400000, guid: dba4731b26f3347d1a2395eb2d971419, type: 2}

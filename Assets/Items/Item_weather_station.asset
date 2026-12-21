@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08a6638a94d14c1d983ae613bda2fe7, type: 3}
+  m_Name: Item_weather_station
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: weather_station
+  nameKey: item.weather_station
+  descriptionKey: desc.weather_station
+  icon: {fileID: 21300000, guid: ee6c5c3eb2cc241b2b9d58bd3131947b, type: 3}
+  category: 9
+  maxStack: 1
+  useEffect: 0
+  shelfLifeMinutes: 0
+  worldPrefab: {fileID: 283052459338269295, guid: 674a1a4adf2de4d05acbf6e94c099129, type: 3}
+  placePrefab: {fileID: 9089319287390198848, guid: 221a2a1d4250e4e45bf6b76acd124fc7, type: 3}

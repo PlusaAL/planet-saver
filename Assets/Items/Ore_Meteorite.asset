@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08a6638a94d14c1d983ae613bda2fe7, type: 3}
+  m_Name: Ore_Meteorite
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: meteorite
+  nameKey: resource.meteorite
+  descriptionKey: desc.meteorite
+  icon: {fileID: 21300000, guid: bdc90219367dc4fec8b3a46dc0581ffe, type: 3}
+  category: 0
+  maxStack: 5
+  useEffect: 0
+  shelfLifeMinutes: 0
+  worldPrefab: {fileID: 800178041397656386, guid: d1d16ad387ffb4a26b97b62a72c8199c, type: 3}
+  placePrefab: {fileID: 0}

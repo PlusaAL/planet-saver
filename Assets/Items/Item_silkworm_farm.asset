@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08a6638a94d14c1d983ae613bda2fe7, type: 3}
+  m_Name: Item_silkworm_farm
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: silkworm_farm
+  nameKey: item.silkworm_farm
+  descriptionKey: desc.silkworm_farm
+  icon: {fileID: 21300000, guid: 58a96b599f4e34dd4b8d50fa73248358, type: 3}
+  category: 9
+  maxStack: 1
+  useEffect: 0
+  shelfLifeMinutes: 0
+  worldPrefab: {fileID: 4581745461174521398, guid: aea5851ab87254859ae826c57bbcbc12, type: 3}
+  placePrefab: {fileID: 1550267588528574949, guid: 257da8e5001f644da83608ec5f80977f, type: 3}

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66b455a5c9aac48be84b1fd975c34248, type: 3}
+  m_Name: Recipe_LabCeilingPanel
+  m_EditorClassIdentifier: Assembly-CSharp::Recipe
+  id: lab_ceiling_panel
+  displayName: Laboratuvar Tavan Paneli
+  nameKey: 
+  description: "Lambal\u0131 tavan plakas\u0131: duvarlar\u0131n \xFCst\xFCne oturur
+    ve alt\u0131n\u0131 ayd\u0131nlat\u0131r. Ara\u015Ft\u0131rmay\u0131 %2 h\u0131zland\u0131r\u0131r."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 12
+  ingredients:
+  - item: {fileID: 11400000, guid: 855e5632a22f64d60bfdd58dc1ae7053, type: 2}
+    amount: 2
+  station: {fileID: 11400000, guid: 495eefc8f882d4ea29ec2c3e0adbf81e, type: 2}
+  startsUnlocked: 1
+  hideNameWhenLocked: 0
+  requirements: []
+  lockedHint: 
+  category: 2
+  outputItem: {fileID: 11400000, guid: 42e6beac6101b4fd8afa267eb1145cb2, type: 2}
+  outputAmount: 1

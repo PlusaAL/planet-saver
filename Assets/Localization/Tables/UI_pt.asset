@@ -1,0 +1,2153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_pt
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pt
+  m_SharedData: {fileID: 11400000, guid: 1bb439f3587514b36879c48d0ef2b707, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3891257344
+    m_Localized: Novo jogo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3899645952
+    m_Localized: Continuar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840256
+    m_Localized: "Configura\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840257
+    m_Localized: Sair do jogo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840258
+    m_Localized: Nenhum jogo salvo ainda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840259
+    m_Localized: "Configura\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840260
+    m_Localized: "As altera\xE7\xF5es s\xE3o aplicadas na hora e salvas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840261
+    m_Localized: "\xC1udio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840262
+    m_Localized: Tela
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840263
+    m_Localized: "Gr\xE1ficos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840264
+    m_Localized: Idioma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840265
+    m_Localized: Volume geral
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840266
+    m_Localized: "M\xFAsica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840267
+    m_Localized: Efeitos sonoros
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840268
+    m_Localized: "Resolu\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840269
+    m_Localized: Modo de tela
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840270
+    m_Localized: Tela cheia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840271
+    m_Localized: Janela
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840272
+    m_Localized: "Sincroniza\xE7\xE3o vertical"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840273
+    m_Localized: Limite de FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840274
+    m_Localized: "Predefini\xE7\xE3o gr\xE1fica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840275
+    m_Localized: Qualidade das texturas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840276
+    m_Localized: "Dist\xE2ncia de vis\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840277
+    m_Localized: Qualidade das sombras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840278
+    m_Localized: Antisserrilhamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840279
+    m_Localized: "Escala de renderiza\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840280
+    m_Localized: "P\xF3s-processamento"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840281
+    m_Localized: Baixa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840282
+    m_Localized: "M\xE9dia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840283
+    m_Localized: Alta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840284
+    m_Localized: Ultra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840285
+    m_Localized: Personalizado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840286
+    m_Localized: Perto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840287
+    m_Localized: "M\xE9dia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840288
+    m_Localized: Longe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840289
+    m_Localized: Muito longe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840290
+    m_Localized: Ligado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840291
+    m_Localized: Desligado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840292
+    m_Localized: Ilimitado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840293
+    m_Localized: Voltar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840294
+    m_Localized: Idioma do jogo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840295
+    m_Localized: Sair do jogo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840296
+    m_Localized: Tem certeza de que deseja sair?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840297
+    m_Localized: Sim, sair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840298
+    m_Localized: "N\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3903840299
+    m_Localized: Carregando
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065216860160
+    m_Localized: N
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065225248768
+    m_Localized: L
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065225248769
+    m_Localized: S
+    m_Metadata:
+      m_Items: []
+  - m_Id: 649065225248770
+    m_Localized: O
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361362755584
+    m_Localized: "Invent\xE1rio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361366949888
+    m_Localized: Personagem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361366949889
+    m_Localized: Arraste para girar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653361366949890
+    m_Localized: Fechar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649790468096
+    m_Localized: Escolha seu nome
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662400
+    m_Localized: "\xC9 o nome exibido no chat."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662401
+    m_Localized: Seu nome
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662402
+    m_Localized: "2-16 caracteres: letras, n\xFAmeros, espa\xE7os, _ ou -"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662403
+    m_Localized: "Come\xE7ar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662404
+    m_Localized: 'Digite uma mensagem (comandos: /help)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662405
+    m_Localized: '{0} entrou no jogo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662406
+    m_Localized: 'Comando desconhecido: {0}. Digite /help para ver os comandos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662407
+    m_Localized: "Voc\xEA n\xE3o tem permiss\xE3o para usar este comando."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662408
+    m_Localized: "Comandos dispon\xEDveis:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662409
+    m_Localized: "Modo voo ativado. Q: subir, E: descer, Shift: mais r\xE1pido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662410
+    m_Localized: Modo voo desativado.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662411
+    m_Localized: Mostra esta lista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662412
+    m_Localized: "Modo voo liga/desliga (Q sobe, E desce, Shift r\xE1pido)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662413
+    m_Localized: "Abre/fecha a lista de min\xE9rios e ba\xFAs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662414
+    m_Localized: Objetos do mapa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662415
+    m_Localized: 'Clique: mostrar / ocultar locais'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662416
+    m_Localized: "Min\xE9rios"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662417
+    m_Localized: "Ba\xFAs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662418
+    m_Localized: Ferro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662419
+    m_Localized: Gelo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662420
+    m_Localized: Cobre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662421
+    m_Localized: "Sil\xEDcio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 659649794662422
+    m_Localized: "Ba\xFA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415486267392
+    m_Localized: Coletar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461696
+    m_Localized: Abrir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461697
+    m_Localized: Pegar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461698
+    m_Localized: "O invent\xE1rio est\xE1 cheio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461699
+    m_Localized: Arraste para fora da janela para soltar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461700
+    m_Localized: "BA\xDA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461701
+    m_Localized: Pegar tudo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461702
+    m_Localized: "Enche fome, sede, energia e oxig\xEAnio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461703
+    m_Localized: "Remove os min\xE9rios e os coloca em outros lugares"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461704
+    m_Localized: "Remove os ba\xFAs e os coloca em outros lugares"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461705
+    m_Localized: "Reabastece todos os ba\xFAs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461706
+    m_Localized: Todas as barras foram enchidas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461707
+    m_Localized: "Min\xE9rios reposicionados."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461708
+    m_Localized: "Ba\xFAs reposicionados."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 665415490461709
+    m_Localized: "{0} ba\xFAs renovados."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 678941646905344
+    m_Localized: "DEP\xD3SITO DA NAVE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 678941646905345
+    m_Localized: "Dep\xF3sito da nave"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084430692352
+    m_Localized: "Carv\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886656
+    m_Localized: "L\xEDtio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886657
+    m_Localized: "Tanque de oxig\xEAnio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886658
+    m_Localized: "Ra\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886659
+    m_Localized: "Bolsa de \xE1gua"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732084434886660
+    m_Localized: Placa de circuito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382784
+    m_Localized: estragado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382785
+    m_Localized: Recurso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382786
+    m_Localized: Comida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382787
+    m_Localized: Bebida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382788
+    m_Localized: Equipamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382789
+    m_Localized: Componente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240971382790
+    m_Localized: Vence em {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577088
+    m_Localized: "Estragado! Este item n\xE3o pode mais ser usado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577089
+    m_Localized: 'Clique direito: Usar ou Soltar'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577090
+    m_Localized: 'Clique direito: Soltar'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577091
+    m_Localized: Usar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577092
+    m_Localized: Soltar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577093
+    m_Localized: "N\xE3o pode ser usado agora"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577094
+    m_Localized: '{0} usado'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577095
+    m_Localized: "Este item estragou e n\xE3o pode ser usado"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577096
+    m_Localized: "O min\xE9rio de ferro que deixa Marte vermelho. Para pain\xE9is,
+      cascos e estruturas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577097
+    m_Localized: "\xC1gua congelada. Derretida para beber, separada para oxig\xEAnio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577098
+    m_Localized: Metal condutor para cabos, circuitos e motores.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577099
+    m_Localized: "Semicondutor obtido de areia e rocha. Base de chips e pain\xE9is
+      solares."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577100
+    m_Localized: "Rocha de carbono inflam\xE1vel. Fonte de combust\xEDvel e calor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577101
+    m_Localized: "Metal leve. Principal material das baterias recarreg\xE1veis."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577102
+    m_Localized: "Oxig\xEAnio comprimido. Use para encher seu oxig\xEAnio totalmente."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577103
+    m_Localized: "Ra\xE7\xE3o embalada a v\xE1cuo. Use para saciar a fome totalmente."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577104
+    m_Localized: "Bolsa de \xE1gua pot\xE1vel. Use para matar a sede totalmente."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 742240975577105
+    m_Localized: "Placa de circuito para reparos e fabrica\xE7\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902562754560
+    m_Localized: GUIA DE TECNOLOGIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948864
+    m_Localized: "FABRICA\xC7\xC3O"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948865
+    m_Localized: "ESTA\xC7\xD5ES"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948866
+    m_Localized: "TERRAFORMA\xC7\xC3O"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948867
+    m_Localized: Fechar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948868
+    m_Localized: "N\xEDvel tecnol\xF3gico: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948869
+    m_Localized: "Fabrica\xE7\xE3o b\xE1sica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948870
+    m_Localized: Ferramentas e equipamentos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948871
+    m_Localized: "Esta\xE7\xF5es de produ\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948872
+    m_Localized: Estruturas e base
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948873
+    m_Localized: Sistemas de energia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948874
+    m_Localized: "Tecnologia avan\xE7ada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948875
+    m_Localized: "Bancada b\xE1sica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948876
+    m_Localized: "Bancada avan\xE7ada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948877
+    m_Localized: "Laborat\xF3rio de biologia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948878
+    m_Localized: "Laborat\xF3rio de tecnologia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948879
+    m_Localized: "Esta\xE7\xF5es especiais"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948880
+    m_Localized: "Produ\xE7\xE3o de oxig\xEAnio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948881
+    m_Localized: Aquecimento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948882
+    m_Localized: "Press\xE3o atmosf\xE9rica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948883
+    m_Localized: "Desenvolvimento biol\xF3gico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948884
+    m_Localized: "Forma\xE7\xE3o de \xE1gua"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948885
+    m_Localized: "Vegeta\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948886
+    m_Localized: "Terraforma\xE7\xE3o avan\xE7ada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948887
+    m_Localized: "Ainda n\xE3o h\xE1 nada nesta categoria."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948888
+    m_Localized: Efeito no planeta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948889
+    m_Localized: '{0}: +{1} / s'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948890
+    m_Localized: 'agora: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948891
+    m_Localized: "ainda n\xE3o medido"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948892
+    m_Localized: "Materiais necess\xE1rios"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948893
+    m_Localized: "Materiais de constru\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948894
+    m_Localized: "Nenhum material necess\xE1rio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948895
+    m_Localized: "Voc\xEA tem: {0}/{1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948896
+    m_Localized: "Voc\xEA tem todos os materiais."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948897
+    m_Localized: Faltam alguns materiais.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948898
+    m_Localized: Produz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948899
+    m_Localized: "Esta\xE7\xE3o de produ\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948900
+    m_Localized: "Sem esta\xE7\xE3o: feito \xE0 m\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948901
+    m_Localized: "Esta\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948902
+    m_Localized: "Feito \xE0 m\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948903
+    m_Localized: Feito aqui
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948904
+    m_Localized: "Nenhuma receita usa esta esta\xE7\xE3o ainda."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948905
+    m_Localized: "Condi\xE7\xE3o de desbloqueio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948906
+    m_Localized: "Desbloqueado desde o in\xEDcio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948907
+    m_Localized: "Desbloqueia conforme voc\xEA avan\xE7a."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948908
+    m_Localized: "Alcance o n\xEDvel tecnol\xF3gico {0} (agora {1})"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948909
+    m_Localized: 'Desbloqueie antes: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948910
+    m_Localized: Eleve {0} do planeta para pelo menos {1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948911
+    m_Localized: ???
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948912
+    m_Localized: Bloqueado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948913
+    m_Localized: Desbloqueado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948914
+    m_Localized: "Pesquis\xE1vel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948915
+    m_Localized: "Fabric\xE1vel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948916
+    m_Localized: Ativo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948917
+    m_Localized: "oxig\xEAnio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948918
+    m_Localized: temperatura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948919
+    m_Localized: "press\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948920
+    m_Localized: biomassa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948921
+    m_Localized: "\xE1gua"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948922
+    m_Localized: plantas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948923
+    m_Localized: "\xEDndice de terraforma\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948924
+    m_Localized: "Define o n\xEDvel tecnol\xF3gico: /techlevel 3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948925
+    m_Localized: Desbloqueia todo o guia e conclui todas as pesquisas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948926
+    m_Localized: "N\xEDvel tecnol\xF3gico: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803902566948927
+    m_Localized: Todas as receitas e tecnologias foram desbloqueadas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050240
+    m_Localized: "Alum\xEDnio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050241
+    m_Localized: Enxofre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050242
+    m_Localized: "N\xEDquel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050243
+    m_Localized: "Tit\xE2nio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050244
+    m_Localized: "Metal leve e inoxid\xE1vel para tanques, carca\xE7as e estruturas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050245
+    m_Localized: "Mineral amarelo de \xE1reas vulc\xE2nicas. Mat\xE9ria-prima de
+      qu\xEDmicos e gases de efeito estufa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178679050246
+    m_Localized: "Metal resistente para eletrodos de baterias e ligas inoxid\xE1veis."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244544
+    m_Localized: "Metal muito forte e leve para ferramentas e pe\xE7as avan\xE7adas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244545
+    m_Localized: Pacote de sementes de grama
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244546
+    m_Localized: Pacote de sementes de flores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244547
+    m_Localized: "Sementes de grama resistentes. Ser\xE3o usadas na primeira cobertura
+      vegetal."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244548
+    m_Localized: "Sementes de flores coloridas. Poder\xE3o ser plantadas conforme
+      a vegeta\xE7\xE3o cresce."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1199178683244549
+    m_Localized: Semente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2863106194661376
+    m_Localized: Teletransportar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2863106203049984
+    m_Localized: Interior da nave
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2863106203049985
+    m_Localized: Exterior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225728
+    m_Localized: "Arm\xE1rio de armazenamento"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225729
+    m_Localized: "Arm\xE1rio de armazenamento"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225730
+    m_Localized: "Arm\xE1rio de 9 espa\xE7os. Clique direito > Colocar para p\xF4-lo
+      \xE0 sua frente; abre com E."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225731
+    m_Localized: "Mob\xEDlia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225732
+    m_Localized: Colocar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225733
+    m_Localized: '{0} colocado'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2888477489225734
+    m_Localized: "Sem espa\xE7o aqui"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320934350848
+    m_Localized: Lanterna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545152
+    m_Localized: "Lanterna LED. Clique direito > Usar liga e desliga; ilumina para
+      onde voc\xEA olha."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545153
+    m_Localized: "Broca avan\xE7ada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545154
+    m_Localized: "Furadeira com ponta de tit\xE2nio. Enquanto estiver no invent\xE1rio,
+      cada min\xE9rio coletado rende +1."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545155
+    m_Localized: Painel de piso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545156
+    m_Localized: "Placa de piso de ferro. Clique direito > Colocar: assenta plana
+      no quadrado \xE0 frente; lado a lado formam uma plataforma."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545157
+    m_Localized: Painel de parede
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545158
+    m_Localized: "Parede de ferro com moldura de alum\xEDnio. Clique direito > Colocar:
+      fica na borda do seu quadrado para onde voc\xEA olha."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545159
+    m_Localized: "Gerador a carv\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545160
+    m_Localized: "Gerador a carv\xE3o posicion\xE1vel. Abra com E e coloque carv\xE3o:
+      cada peda\xE7o queima 4 minutos e as m\xE1quinas a 16 m trabalham 30% mais
+      r\xE1pido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545161
+    m_Localized: Painel solar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545162
+    m_Localized: "Painel solar posicion\xE1vel. Gera energia de dia: as m\xE1quinas
+      a 14 m trabalham 20% mais r\xE1pido. Tamb\xE9m usado no espelho orbital."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545163
+    m_Localized: "Bateria de l\xEDtio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545164
+    m_Localized: "Bateria de l\xEDtio-n\xEDquel. Necess\xE1ria para o exoesqueleto,
+      o traje avan\xE7ado e o espelho orbital."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545165
+    m_Localized: Ferramenta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545166
+    m_Localized: "Pe\xE7a"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545167
+    m_Localized: Fabricar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545168
+    m_Localized: Construir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545169
+    m_Localized: "Constru\xEDdo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545170
+    m_Localized: '{0} fabricado'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545171
+    m_Localized: "{0} constru\xEDdo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545172
+    m_Localized: "Esta receita ainda est\xE1 bloqueada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545173
+    m_Localized: "Construa primeiro a esta\xE7\xE3o: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545174
+    m_Localized: Faltam materiais
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545175
+    m_Localized: "Sem espa\xE7o no invent\xE1rio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320938545176
+    m_Localized: "Esta receita n\xE3o produz item"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739456
+    m_Localized: Pausado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739457
+    m_Localized: Continuar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739458
+    m_Localized: Salvar jogo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739459
+    m_Localized: Carregar jogo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739460
+    m_Localized: Menu principal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739461
+    m_Localized: Sair do jogo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739462
+    m_Localized: "O progresso n\xE3o salvo ser\xE1 perdido. Tem certeza?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739463
+    m_Localized: Sim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739464
+    m_Localized: "N\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739465
+    m_Localized: Cancelar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739466
+    m_Localized: Excluir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739467
+    m_Localized: Salvar jogo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739468
+    m_Localized: Continuar de um save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739469
+    m_Localized: Slot {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739470
+    m_Localized: Slot vazio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739471
+    m_Localized: Clique para salvar aqui
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739472
+    m_Localized: "{0}  \u2022  Tempo {1}  \u2022  {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739473
+    m_Localized: Dentro da nave
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739474
+    m_Localized: "Superf\xEDcie de Marte"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739475
+    m_Localized: Nomeie o save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739476
+    m_Localized: Nome do save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739477
+    m_Localized: "\"{0}\" ser\xE1 substitu\xEDdo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739478
+    m_Localized: Salvar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739479
+    m_Localized: 'Jogo salvo: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739480
+    m_Localized: Falha ao salvar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739481
+    m_Localized: Nenhum jogo salvo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739482
+    m_Localized: Excluir "{0}"?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739483
+    m_Localized: Save {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739484
+    m_Localized: '{0} h {1} min'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739485
+    m_Localized: '{0} min'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739486
+    m_Localized: "{0} deve estar constru\xEDdo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3989320942739487
+    m_Localized: 'Save carregado: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825124773888
+    m_Localized: "M\xE1quina"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968192
+    m_Localized: Examinar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968193
+    m_Localized: Usar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968194
+    m_Localized: "Gerador de oxig\xEAnio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968195
+    m_Localized: "Libera oxig\xEAnio na atmosfera e cria uma \xE1rea respir\xE1vel
+      ao redor. Clique direito > Colocar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968196
+    m_Localized: Aquecedor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968197
+    m_Localized: "Aumenta aos poucos a temperatura da superf\xEDcie. Clique direito
+      > Colocar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968198
+    m_Localized: Liberador de gases
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968199
+    m_Localized: "Aumenta a press\xE3o atmosf\xE9rica com gases de efeito estufa.
+      Clique direito > Colocar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968200
+    m_Localized: "Unidade de micr\xF3bios"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968201
+    m_Localized: Aumenta a biomassa e produz um pacote de comida a cada poucos minutos
+      (pegue com E). Clique direito > Colocar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968202
+    m_Localized: Derretedor de gelo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968203
+    m_Localized: "Aumenta a \xE1gua do planeta e enche uma bolsa de \xE1gua a cada
+      poucos minutos (pegue com E). Clique direito > Colocar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968204
+    m_Localized: "Perfuratriz planet\xE1ria"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968205
+    m_Localized: "Extrai um min\xE9rio aleat\xF3rio a cada poucos minutos para o
+      dep\xF3sito (abra com E). Clique direito > Colocar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968206
+    m_Localized: "Esta\xE7\xE3o meteorol\xF3gica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968207
+    m_Localized: Mede os valores do planeta; leia com E. Clique direito > Colocar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968208
+    m_Localized: "Esta\xE7\xE3o de sat\xE9lite"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968209
+    m_Localized: "Conecta-se aos sat\xE9lites: enquanto existir, as tecnologias de
+      terraforma\xE7\xE3o podem ser pesquisadas no guia. Clique direito > Colocar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968210
+    m_Localized: Painel de teto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968211
+    m_Localized: Placa de teto com encaixes de luz para construir uma base.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968212
+    m_Localized: '{0} funcionando: +{1} de {2} por segundo'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968213
+    m_Localized: "Link de sat\xE9lite ativo: voc\xEA pode pesquisar tecnologias de
+      terraforma\xE7\xE3o no guia (B)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968214
+    m_Localized: "Medi\xE7\xF5es da esta\xE7\xE3o meteorol\xF3gica:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968215
+    m_Localized: Pesquisar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968216
+    m_Localized: "{0} pesquisado: j\xE1 pode ser fabricado"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968217
+    m_Localized: "{0} fabricado. Instale com clique direito > Colocar no invent\xE1rio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4016825128968218
+    m_Localized: "Coloque uma esta\xE7\xE3o de sat\xE9lite para pesquisar (Estruturas)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862656
+    m_Localized: "Painel de parede de laborat\xF3rio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862657
+    m_Localized: "Parede de laborat\xF3rio com faixa de luz e janela. Clique direito
+      > Colocar. Cada painel de laborat\xF3rio acelera a pesquisa em 2%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862658
+    m_Localized: "Painel de piso de laborat\xF3rio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862659
+    m_Localized: "Piso branco de laborat\xF3rio. Clique direito > Colocar (na grade).
+      Cada painel de laborat\xF3rio acelera a pesquisa em 2%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862660
+    m_Localized: "Painel de teto de laborat\xF3rio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862661
+    m_Localized: "Placa de teto com l\xE2mpada: apoia-se nas paredes e ilumina a
+      sala. Acelera a pesquisa em 2%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862662
+    m_Localized: "Bancada de laborat\xF3rio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862663
+    m_Localized: "Bancada de laborat\xF3rio. Clique direito > Colocar; E abre o guia
+      e a \xE1rvore de pesquisa. Acelera a pesquisa em 15%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862664
+    m_Localized: Servidor BioCore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862665
+    m_Localized: "Servidor BioCore. Clique direito > Colocar. Acelera a pesquisa
+      em 15% + 35% (at\xE9 2); E mostra a pesquisa em andamento."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862666
+    m_Localized: "M\xF3dulo detector DSU-1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862667
+    m_Localized: "Detector DSU-1. Clique direito > Colocar; E escaneia 250 m, conta
+      os min\xE9rios e marca o tipo escolhido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862668
+    m_Localized: "C\xE2mara de esteriliza\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862669
+    m_Localized: "C\xE2mara de esteriliza\xE7\xE3o (5 espa\xE7os). Comida, \xE1gua
+      e tanques de oxig\xEAnio ficam frescos em 30 s, at\xE9 os estragados."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862670
+    m_Localized: "Tanque de nitrog\xEAnio l\xEDquido"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4021822289862671
+    m_Localized: "Tanque de nitrog\xEAnio l\xEDquido (9 espa\xE7os). Nada guardado
+      estraga."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042112
+    m_Localized: "\xC1rvore de pesquisa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042113
+    m_Localized: Fechar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042114
+    m_Localized: 'Velocidade de pesquisa: {0}%'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042115
+    m_Localized: 'Pesquisando: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042116
+    m_Localized: "Nenhuma pesquisa em andamento. Escolha um n\xF3 na \xE1rvore."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042117
+    m_Localized: Faltam {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042118
+    m_Localized: "Conclu\xEDda"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042119
+    m_Localized: Em andamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042120
+    m_Localized: "Dispon\xEDvel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042121
+    m_Localized: Bloqueada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042122
+    m_Localized: Iniciar pesquisa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042123
+    m_Localized: Cancelar pesquisa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042124
+    m_Localized: Pesquisa cancelada; materiais devolvidos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042125
+    m_Localized: "Conclu\xEDda"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042126
+    m_Localized: "Pesquisa iniciada: {0}. Avan\xE7a enquanto voc\xEA joga."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042127
+    m_Localized: "Pesquisa conclu\xEDda: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399934042128
+    m_Localized: "Pr\xE9-requisitos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236416
+    m_Localized: "Sem pr\xE9-requisitos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236417
+    m_Localized: "Uma esta\xE7\xE3o de sat\xE9lite instalada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236418
+    m_Localized: Custo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236419
+    m_Localized: "Nenhum material necess\xE1rio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236420
+    m_Localized: Tempo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236421
+    m_Localized: '{0}  ({1} na sua velocidade)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236422
+    m_Localized: "Cada item de laborat\xF3rio instalado acelera a pesquisa em 15%
+      (m\xE1x. 5)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236423
+    m_Localized: Desbloqueia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236424
+    m_Localized: "esta\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236425
+    m_Localized: "terraforma\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236426
+    m_Localized: receita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236427
+    m_Localized: Termine (ou cancele) primeiro a pesquisa atual.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236428
+    m_Localized: "Pesquise primeiro os pr\xE9-requisitos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236429
+    m_Localized: "Instale primeiro uma esta\xE7\xE3o de sat\xE9lite."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236430
+    m_Localized: Faltam materiais.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236431
+    m_Localized: "Constru\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236432
+    m_Localized: "Eletr\xF4nica e energia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236433
+    m_Localized: "Minera\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236434
+    m_Localized: "Terraforma\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236435
+    m_Localized: Biologia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236436
+    m_Localized: Pesquisa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236437
+    m_Localized: 'Pesquisa: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236438
+    m_Localized: "Abrir na \xE1rvore de pesquisa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4027399938236439
+    m_Localized: 'Desbloqueia com pesquisa: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268734222336
+    m_Localized: Etapa {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416640
+    m_Localized: Melhoria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416641
+    m_Localized: Efeito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416642
+    m_Localized: 'Total atual: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416643
+    m_Localized: "\u2014"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416644
+    m_Localized: "+{0} por min\xE9rio coletado"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416645
+    m_Localized: "M\xE1quinas de produ\xE7\xE3o {0}% mais r\xE1pidas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416646
+    m_Localized: "Pesquisa {0}% mais r\xE1pida"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416647
+    m_Localized: "Comida, \xE1gua e tanques novos duram {0}% mais"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416648
+    m_Localized: "M\xE1quinas de terraforma\xE7\xE3o {0}% mais fortes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416649
+    m_Localized: "{0}% menos oxig\xEAnio l\xE1 fora"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416650
+    m_Localized: Correr e pular gastam {0}% menos energia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416651
+    m_Localized: A fome aumenta {0}% mais devagar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416652
+    m_Localized: A sede aumenta {0}% mais devagar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4033268738416653
+    m_Localized: "Sobreviv\xEAncia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392000
+    m_Localized: Lanterna ligada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392001
+    m_Localized: Lanterna desligada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392002
+    m_Localized: Vaso de sementes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392003
+    m_Localized: "Vaso com solo marciano. Aumenta a vegeta\xE7\xE3o, espalha grama
+      ao redor e produz sementes de grama a cada poucos minutos (pegue com E)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392004
+    m_Localized: Semeadora
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392005
+    m_Localized: "Espalha sementes com o vento: cria a maior \xE1rea de grama ao
+      redor. Clique direito > Colocar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392006
+    m_Localized: Campo de flores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392007
+    m_Localized: "Campo de flores: aumenta r\xE1pido a vegeta\xE7\xE3o, espalha grama
+      e flores e produz sementes de flores a cada poucos minutos (pegue com E)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392008
+    m_Localized: Link do espelho orbital
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4659806907392009
+    m_Localized: "Direciona os espelhos em \xF3rbita; aquece r\xE1pido o planeta
+      todo. Clique direito > Colocar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946816
+    m_Localized: "Muda de \xE1rvore"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946817
+    m_Localized: "\xC1rvore jovem adaptada a Marte. Plante com clique direito > Colocar.
+      Cresce quando calor e \xE1gua passam de 10; adulta, produz oxig\xEAnio e vegeta\xE7\xE3o
+      e espalha grama."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946818
+    m_Localized: "\xC1rvore adulta: +{0} vegeta\xE7\xE3o e +{1} oxig\xEAnio por segundo.
+      Espalha grama."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946819
+    m_Localized: "A muda est\xE1 crescendo: {0}%"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946820
+    m_Localized: "A muda n\xE3o cresce ({0}%): calor {1}/{2}, \xE1gua {3}/{4}. Construa
+      aquecedores e derretedores de gelo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946821
+    m_Localized: "Vegeta\xE7\xE3o: {0} tufos de grama, {1} flores, {2} \xE1rvores"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4670339974946822
+    m_Localized: 'Define um valor do planeta: /planet plants 300'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204473286656
+    m_Localized: Fauna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480960
+    m_Localized: Larvas de inseto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480961
+    m_Localized: Larvas vivas num pote de terra. Material para a colmeia, o jardim
+      de borboletas e a fazenda de bichos-da-seda.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480962
+    m_Localized: Mel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480963
+    m_Localized: Mel de abelhas marcianas. Sacia a fome e nunca estraga.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480964
+    m_Localized: Seda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480965
+    m_Localized: "Fibra leve e resistente dos casulos do bicho-da-seda. Material
+      para pesquisas avan\xE7adas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480966
+    m_Localized: Incubadora de larvas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480967
+    m_Localized: Vitrine aquecida. Coloque-a; produz larvas a cada poucos minutos
+      (E para coletar).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480968
+    m_Localized: Colmeia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480969
+    m_Localized: "Colmeia de abelhas marcianas. Precisa de flores (vegeta\xE7\xE3o
+      40). Produz mel; a poliniza\xE7\xE3o fortalece as m\xE1quinas de plantas em
+      15%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480970
+    m_Localized: Jardim de borboletas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480971
+    m_Localized: "Jardim de flores com rede. Precisa de vegeta\xE7\xE3o 60 e oxig\xEAnio
+      30. Adiciona oxig\xEAnio, espalha flores e produz larvas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480972
+    m_Localized: Fazenda de bichos-da-seda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480973
+    m_Localized: "Prateleiras com folhas de amoreira. Precisa de vegeta\xE7\xE3o
+      100 e calor 10. Aumenta a biomassa e produz seda."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480974
+    m_Localized: "{0} funcionando: +{1} biomassa por segundo, m\xE1quinas de plantas
+      {2}% mais fortes (poliniza\xE7\xE3o)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480975
+    m_Localized: '{0} funcionando: +{1} biomassa por segundo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480976
+    m_Localized: "{0} aguardando, os insetos ainda n\xE3o sobrevivem: {1}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4722204477480977
+    m_Localized: "Insetos: {0} col\xF4nias ativas, {1} insetos voando"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099072
+    m_Localized: "Modo criativo liga/desliga: tudo liberado, fabrica\xE7\xE3o e pesquisa
+      gr\xE1tis e instant\xE2neas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099073
+    m_Localized: "Velocidade do jogo: /speed 5 (0.1\u201350); /speed sozinho redefine"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099074
+    m_Localized: "Modo criativo ativado: tudo desbloqueado e no m\xE1ximo; fabrica\xE7\xE3o
+      e pesquisa gr\xE1tis e instant\xE2neas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099075
+    m_Localized: 'Modo criativo desativado: fabricar volta a exigir materiais e tempo
+      (os desbloqueios permanecem).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099076
+    m_Localized: "Velocidade do jogo: \xD7{0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4746002132099077
+    m_Localized: 'Uso: /speed 5 (0.1 a 50, /speed sozinho redefine)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194624
+    m_Localized: '{0}: parado no momento.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194625
+    m_Localized: "Tempo {0}, hora {1:00}:{2:00}, chance de chuva {3}%. Todos os valores
+      est\xE3o no Centro de Controle da nave."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194626
+    m_Localized: chuvoso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194627
+    m_Localized: nublado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194628
+    m_Localized: limpo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194629
+    m_Localized: "Centro de Controle de Terraforma\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194630
+    m_Localized: "Define a hora: /time 18 (0\u201324)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194631
+    m_Localized: 'Quantos minutos dura um dia: /daylength 10'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194632
+    m_Localized: 'Define o clima: /weather rain, clear ou auto'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194633
+    m_Localized: Hora {0:00}:{1:00} (um dia dura {2} min)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194634
+    m_Localized: 'Clima: {0}  (chuva {1}%, nuvens {2}%, chance {3}%)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4868357479194635
+    m_Localized: "Est\xE1 chovendo em Marte! A terraforma\xE7\xE3o est\xE1 funcionando."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131515125030912
+    m_Localized: "Lista as regi\xF5es; /region 3 50 deixa a regi\xE3o 3 em 50%, /region
+      all 100 todas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131515129225216
+    m_Localized: "Regi\xF5es:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456320
+    m_Localized: Controles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456321
+    m_Localized: Teclas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456322
+    m_Localized: Sensibilidade do mouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456323
+    m_Localized: Inverter mouse (vertical)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456324
+    m_Localized: "Painel de miss\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456325
+    m_Localized: "Pilares de luz das regi\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456326
+    m_Localized: Tutorial de teclas (novo jogo)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069814456327
+    m_Localized: Frente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650624
+    m_Localized: "Tr\xE1s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650625
+    m_Localized: Esquerda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650626
+    m_Localized: Direita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650627
+    m_Localized: Correr
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650628
+    m_Localized: Pular
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650629
+    m_Localized: Interagir (coletar, abrir)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650630
+    m_Localized: "Invent\xE1rio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650631
+    m_Localized: Guia de tecnologia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650632
+    m_Localized: "\xC1rvore de pesquisa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650633
+    m_Localized: "Mapa de regi\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650634
+    m_Localized: "Painel de miss\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650635
+    m_Localized: Chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650636
+    m_Localized: "C\xE2mera (1\xAA / 3\xAA pessoa)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650637
+    m_Localized: "Pressione uma tecla\u2026 (Esc: cancelar)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650638
+    m_Localized: "Restaurar padr\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650639
+    m_Localized: "Mouse: olhar \xB7 Esc: menu (fixos). Teclas vermelhas est\xE3o
+      usadas duas vezes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650640
+    m_Localized: Guardar tudo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6829069818650641
+    m_Localized: "O recipiente est\xE1 cheio; alguns itens ficaram com voc\xEA."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009728
+    m_Localized: "Miss\xF5es e conquistas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009729
+    m_Localized: "O gerador ficou sem carv\xE3o: abra com E e coloque carv\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009730
+    m_Localized: "O gerador est\xE1 ligado: m\xE1quinas a {0} m trabalham {1}% mais
+      r\xE1pido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009731
+    m_Localized: "O painel est\xE1 gerando energia: m\xE1quinas a {0} m trabalham
+      {1}% mais r\xE1pido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009732
+    m_Localized: "O painel est\xE1 parado: o sol se p\xF4s."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009733
+    m_Localized: "{0} aguardando: os insetos n\xE3o respiram. Leve-o para a \xE1rea
+      azul de um gerador de oxig\xEAnio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009734
+    m_Localized: "Seres vivos precisam de oxig\xEAnio: coloque dentro da \xE1rea
+      azul de um gerador."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009735
+    m_Localized: "Seu oxig\xEAnio est\xE1 acabando: volte \xE0 \xE1rea azul da nave
+      ou de um gerador."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009736
+    m_Localized: "Oxig\xEAnio quase no fim! V\xE1 a uma \xE1rea de oxig\xEAnio ou
+      use um tanque."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009737
+    m_Localized: "Voc\xEA est\xE1 com sede: beba uma bolsa de \xE1gua."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009738
+    m_Localized: "Voc\xEA vai desmaiar de sede! Beba \xE1gua."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009739
+    m_Localized: "Voc\xEA est\xE1 com fome: coma uma ra\xE7\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009740
+    m_Localized: "Voc\xEA vai desmaiar de fome! Coma algo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009741
+    m_Localized: "VOC\xCA DESMAIOU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009742
+    m_Localized: "Seu oxig\xEAnio acabou."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009743
+    m_Localized: "Voc\xEA desmaiou de sede."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009744
+    m_Localized: "Voc\xEA desmaiou de fome."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009745
+    m_Localized: "Voc\xEA perdeu tudo o que carregava. Acorda no ponto de pouso\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6844410280009746
+    m_Localized: "Voc\xEA voltou. Os itens que carregava se perderam."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177856
+    m_Localized: "Pegar\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177857
+    m_Localized: "Guardar\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177858
+    m_Localized: "Dividir\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177859
+    m_Localized: Pegar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177860
+    m_Localized: Guardar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177861
+    m_Localized: Dividir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6911081917177862
+    m_Localized: Tudo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6933827233505280
+    m_Localized: Contador de FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6956993620205568
+    m_Localized: "\xC1rvores ainda n\xE3o crescem fora de uma \xE1rea de oxig\xEAnio:
+      o oxig\xEAnio do planeta deve ser pelo menos {0}. Por enquanto, plante a muda
+      na \xE1rea azul de um gerador de oxig\xEAnio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6956993620205569
+    m_Localized: "A muda n\xE3o consegue crescer ({0}%): est\xE1 fora de uma \xE1rea
+      de oxig\xEAnio e o oxig\xEAnio do planeta \xE9 {1}/{2}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951104
+    m_Localized: Multijogador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951105
+    m_Localized: MULTIJOGADOR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951106
+    m_Localized: Seu nome
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951107
+    m_Localized: Entrar no jogo de um amigo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951108
+    m_Localized: "C\xF3digo de convite"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951109
+    m_Localized: Entrar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951110
+    m_Localized: "Abra seu mundo para amigos (at\xE9 4 jogadores)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951111
+    m_Localized: Novo mundo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951112
+    m_Localized: Abrir mundo salvo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951113
+    m_Localized: "Voc\xEA tamb\xE9m pode abrir seu mundo dentro do jogo: Esc > Convidar
+      amigos. O anfitri\xE3o salva o jogo; a sess\xE3o termina quando ele sai."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951114
+    m_Localized: "Digite primeiro o c\xF3digo que seu amigo deu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951115
+    m_Localized: "Seu nome deve ter 2-16 caracteres (letras, n\xFAmeros, espa\xE7os,
+      _ ou -)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951116
+    m_Localized: Conectando ao mundo do seu amigo...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951117
+    m_Localized: Abrindo seu mundo para amigos...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951118
+    m_Localized: Abrindo...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951119
+    m_Localized: "Seu mundo est\xE1 aberto! C\xF3digo: {0} (copiado). Amigos entram
+      em Menu > Multijogador > Entrar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951120
+    m_Localized: "Voc\xEA entrou no jogo! ({0}/{1} jogadores)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951121
+    m_Localized: "Nenhum jogo aberto com este c\xF3digo. Confira o c\xF3digo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951122
+    m_Localized: "Este jogo est\xE1 cheio (at\xE9 4 jogadores)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951123
+    m_Localized: "N\xE3o foi poss\xEDvel conectar aos servi\xE7os online. Verifique
+      sua internet."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951124
+    m_Localized: "N\xE3o foi poss\xEDvel conectar: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951125
+    m_Localized: "Conex\xE3o com o anfitri\xE3o perdida. Voltando ao menu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951126
+    m_Localized: "A sess\xE3o online fechou; voc\xEA continua sozinho no seu mundo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951127
+    m_Localized: '{0} entrou no jogo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951128
+    m_Localized: '{0} saiu do jogo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951129
+    m_Localized: Convidar amigos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951130
+    m_Localized: "C\xF3digo: {0} \xB7 Copiar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951131
+    m_Localized: "C\xF3digo copiado: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951132
+    m_Localized: "\u25CF Online \xB7 C\xF3digo {0} \xB7 {1}/{2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951133
+    m_Localized: "\u25CF Online \xB7 {0}/{1} jogadores"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951134
+    m_Localized: "S\xF3 o anfitri\xE3o do mundo pode salvar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7005030811951135
+    m_Localized: "Online, s\xF3 o anfitri\xE3o pode mudar a velocidade."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7007709378371584
+    m_Localized: Menu
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

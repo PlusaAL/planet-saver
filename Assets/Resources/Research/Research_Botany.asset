@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4a2a0a05539e44d7b5f92c9f439ce62, type: 3}
+  m_Name: Research_Botany
+  m_EditorClassIdentifier: Assembly-CSharp::ResearchNode
+  id: botany
+  displayName: Botanik
+  description: "\xC7imi geni\u015F alana yayan tohum ekici ve \xE7i\xE7ek tarlas\u0131."
+  nameKey: 
+  descriptionKey: 
+  icon: {fileID: 21300000, guid: 598f5155bb1b24dafb4fc01a24c6435d, type: 3}
+  branch: 5
+  tier: 5
+  prerequisites:
+  - {fileID: 11400000, guid: 363dae69a31964221873a281aaf8c199, type: 2}
+  cost:
+  - item: {fileID: 11400000, guid: a5b7e73291d48498aab4f32badeaf580, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: a3ff31e8222444d70b73d795013d172d, type: 2}
+    amount: 2
+  seconds: 540
+  needsUplink: 1
+  startsResearched: 0
+  unlocks:
+  - {fileID: 11400000, guid: 02ca733d249a242ca81431655562ea8c, type: 2}
+  - {fileID: 11400000, guid: 187c0831310dc488386188d392cf4896, type: 2}
+  effect: 0
+  effectValue: 0

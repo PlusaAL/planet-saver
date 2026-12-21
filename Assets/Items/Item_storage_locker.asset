@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08a6638a94d14c1d983ae613bda2fe7, type: 3}
+  m_Name: Item_storage_locker
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: storage_locker
+  nameKey: item.storage_locker
+  descriptionKey: desc.storage_locker
+  icon: {fileID: 21300000, guid: 8cb707d75b9e64c6f8d7cf66b3a42dfa, type: 3}
+  category: 6
+  maxStack: 2
+  useEffect: 0
+  shelfLifeMinutes: 0
+  worldPrefab: {fileID: 2792672205838939234, guid: 8d66b49b9bbbf46db8155b8a7e995389, type: 3}
+  placePrefab: {fileID: 9072159331646643725, guid: 7d2d25c356cb5450399766f65db1e01b, type: 3}

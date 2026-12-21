@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f6fa6dfb3d85440ab37c6a7a5d461cc, type: 3}
+  m_Name: Station_BasicWorkbench
+  m_EditorClassIdentifier: Assembly-CSharp::CraftingStation
+  id: basic_workbench
+  displayName: "Temel \xDCretim Masas\u0131"
+  nameKey: 
+  description: "Mekikle gelen katlanabilir \xE7al\u0131\u015Fma masas\u0131. Su,
+    oksijen t\xFCp\xFC, basit alet ve yap\u0131 par\xE7alar\u0131 \xFCretir."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 0
+  ingredients:
+  - item: {fileID: 11400000, guid: d22263778898f4f5496d6981c13692fa, type: 2}
+    amount: 4
+  - item: {fileID: 11400000, guid: 4057e2c1c32e4475d82f987cc63a8e19, type: 2}
+    amount: 2
+  station: {fileID: 0}
+  startsUnlocked: 1
+  hideNameWhenLocked: 0
+  requirements: []
+  lockedHint: 
+  category: 0
+  startsBuilt: 1

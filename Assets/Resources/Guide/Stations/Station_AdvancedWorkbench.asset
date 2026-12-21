@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f6fa6dfb3d85440ab37c6a7a5d461cc, type: 3}
+  m_Name: Station_AdvancedWorkbench
+  m_EditorClassIdentifier: Assembly-CSharp::CraftingStation
+  id: advanced_workbench
+  displayName: "Geli\u015Fmi\u015F \xDCretim Masas\u0131"
+  nameKey: 
+  description: "Hassas elektronik, geli\u015Fmi\u015F alet ve enerji par\xE7alar\u0131
+    \xFCretebilen masa."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: 6cda4605bf1554f5b819ad97d172b4d6, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: d22263778898f4f5496d6981c13692fa, type: 2}
+    amount: 4
+  - item: {fileID: 11400000, guid: 4057e2c1c32e4475d82f987cc63a8e19, type: 2}
+    amount: 2
+  station: {fileID: 0}
+  startsUnlocked: 1
+  hideNameWhenLocked: 0
+  requirements: []
+  lockedHint: 
+  category: 1
+  startsBuilt: 0

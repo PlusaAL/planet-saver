@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4a2a0a05539e44d7b5f92c9f439ce62, type: 3}
+  m_Name: Research_AdvancedSuit
+  m_EditorClassIdentifier: Assembly-CSharp::ResearchNode
+  id: advanced_suit
+  displayName: "Geli\u015Fmi\u015F Uzay Giysisi"
+  description: "\xC7ift katmanl\u0131, s\u0131zd\u0131rmaz giysi: d\u0131\u015Far\u0131da
+    %25 daha az oksijen harcars\u0131n (\xF6nceki geli\u015Ftirmeyle toplan\u0131r)."
+  nameKey: 
+  descriptionKey: 
+  icon: {fileID: 21300000, guid: b9c99cb36c24b4692ad38810ddc4fe7e, type: 3}
+  branch: 2
+  tier: 5
+  prerequisites:
+  - {fileID: 11400000, guid: 6a49df7ec14bf447b97498bb66dfefbc, type: 2}
+  cost:
+  - item: {fileID: 11400000, guid: 6cda4605bf1554f5b819ad97d172b4d6, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 0f1d1364a8b7f4c209af64d3bf71bc50, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 855e5632a22f64d60bfdd58dc1ae7053, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 13486aae4d1524f4b96f988e69570b33, type: 2}
+    amount: 1
+  seconds: 480
+  needsUplink: 0
+  startsResearched: 0
+  unlocks: []
+  effect: 6
+  effectValue: 0.25

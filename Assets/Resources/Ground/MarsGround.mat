@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MarsGround
+  m_Shader: {fileID: 4800000, guid: fc32e6036ef8a4d2d86fb944029ee29a, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GravelAlb:
+        m_Texture: {fileID: 2800000, guid: 67e695c6dec244f778f690d619c85e45, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GravelNrm:
+        m_Texture: {fileID: 2800000, guid: fd01d85806ef14010a2bf64413628ae9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Macro:
+        m_Texture: {fileID: 2800000, guid: e8de9df4810424c25b02252251829251, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RockAlb:
+        m_Texture: {fileID: 2800000, guid: 1477dac9232db44f89606c53ce5b3091, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RockNrm:
+        m_Texture: {fileID: 2800000, guid: e42b9e89e381f48d6ab34a5260b08a0f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SandAlb:
+        m_Texture: {fileID: 2800000, guid: 4e301f0b58be54ea68fcab497a79d73e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SandNrm:
+        m_Texture: {fileID: 2800000, guid: 23588ce029a53407c97a73ac6366246d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _DetailNormal: 1
+    - _MapBlur: 2.5
+    - _MapColour: 0.75
+    - _MapNormalStrength: 1
+    - _NearFade: 30
+    - _Smoothness: 0.08
+    m_Colors:
+    - _Tiles: {r: 0.5, g: 0.6, b: 2, a: 64}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

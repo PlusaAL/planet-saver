@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f6fa6dfb3d85440ab37c6a7a5d461cc, type: 3}
+  m_Name: Station_ChemicalRefinery
+  m_EditorClassIdentifier: Assembly-CSharp::CraftingStation
+  id: chemical_refinery
+  displayName: Kimya Rafinerisi
+  nameKey: 
+  description: "S\xFClf\xFCr\xFC i\u015Fleyerek sera gaz\u0131 ve kimyasal \xFCreten
+    tesis."
+  descriptionKey: 
+  icon: {fileID: 0}
+  order: 4
+  ingredients:
+  - item: {fileID: 11400000, guid: 59359c973ccb74b5ba967f1c0e776b18, type: 2}
+    amount: 4
+  - item: {fileID: 11400000, guid: d22263778898f4f5496d6981c13692fa, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: 4057e2c1c32e4475d82f987cc63a8e19, type: 2}
+    amount: 2
+  station: {fileID: 0}
+  startsUnlocked: 0
+  hideNameWhenLocked: 0
+  requirements:
+  - kind: 3
+    techLevel: 1
+    entry: {fileID: 11400000, guid: 8acb6e9def47d4ebab1fcd8e8f495f5d, type: 2}
+    stat: 0
+    minValue: 0
+  lockedHint: 
+  category: 4
+  startsBuilt: 0

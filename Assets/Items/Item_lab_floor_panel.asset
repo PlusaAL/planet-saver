@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f08a6638a94d14c1d983ae613bda2fe7, type: 3}
+  m_Name: Item_lab_floor_panel
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: lab_floor_panel
+  nameKey: item.lab_floor_panel
+  descriptionKey: desc.lab_floor_panel
+  icon: {fileID: 21300000, guid: 09722da4f071a49e6896a04f03fec2c1, type: 3}
+  category: 8
+  maxStack: 10
+  useEffect: 0
+  shelfLifeMinutes: 0
+  worldPrefab: {fileID: 3432850016227832684, guid: 0fa6551d81db84c35864cef79c06f89d, type: 3}
+  placePrefab: {fileID: 6638326006460247424, guid: 5b6bb8374406d4d5280cbdb383ad8938, type: 3}
